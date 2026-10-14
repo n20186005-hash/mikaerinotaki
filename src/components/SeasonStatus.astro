@@ -1,5 +1,6 @@
 ---
 import { status } from '../data/status';
+import { entity } from '../data/entity';
 import { L, type Localized } from '../i18n/types';
 import type { Locale } from '../i18n/config';
 
@@ -16,4 +17,6 @@ const t = (o: Localized) => L(o, locale);
     {status.highlights.map((h) => <span>{t(h)}</span>)}
   </div>
   <div class="state"><span class="dot"></span>{t(status.state)}</div>
+  <p class="checked"><a href={entity.govtTourismUrl} target="_blank" rel="noopener noreferrer">{t({ ja: '公式の開花・祭り情報 ↗', en: 'Official bloom & festival info ↗', 'zh-Hant': '官方花況・祭典資訊 ↗' })}</a></p>
+  <p class="checked">{t(status.checkedAt)}</p>
 </aside>

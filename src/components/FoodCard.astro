@@ -17,6 +17,7 @@ const { place, locale = 'ja' } = Astro.props;
   <div class="food__body">
     <h3>{L(place.name, locale)}</h3>
     <p class="sub">{L(place.sub, locale)}</p>
+    {place.distance && <p class="food__dist">📍 {L(place.distance, locale)}</p>}
     <p>{L(place.desc, locale)}</p>
     <div class="food__meta">
       {place.pills.map((p) => <span class={`pill${p.warn ? ' warn' : ''}`}>{L(p.text, locale)}</span>)}

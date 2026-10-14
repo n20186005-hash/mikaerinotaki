@@ -183,6 +183,9 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; line-height: 1.4; 
 .status-card .tags span { font-size: .78rem; padding: 4px 11px; border-radius: 999px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.2); }
 .status-card .state { margin-top: 14px; font-size: .82rem; color: rgba(255,255,255,.9); display: flex; align-items: center; gap: 8px; }
 .status-card .dot { width: 8px; height: 8px; border-radius: 50%; background: #9ed3a5; box-shadow: 0 0 0 4px rgba(158,211,165,.25); }
+.status-card .checked { margin: 10px 0 0; font-size: .7rem; color: rgba(255,255,255,.72); }
+.status-card .checked a { color: var(--sand); text-decoration: underline; }
+.status-card .checked a:hover { color: #fff; }
 
 /* ============================================================
    Buttons

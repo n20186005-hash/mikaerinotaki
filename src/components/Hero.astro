@@ -26,7 +26,7 @@ const t = (o: Localized) => L(o, locale);
         <p class="hero__badge">{t({ ja: '日本の滝百選 / 佐賀・唐津・相知', en: 'Japan’s 100 Falls / Saga · Karatsu · Arito', 'zh-Hant': '日本瀑布百選 / 佐賀・唐津・相知' })}</p>
         <h1>
           {entity.fullName}
-          <span class="hero__h1meta">（{entity.state}{entity.city}・{entity.fullNameEn}）</span>
+          <span class="hero__h1meta">{t({ ja: `（みかえりのたき・${entity.state}${entity.city}）`, en: `(Mikaeri No Taki Falls · ${entity.stateEn}, ${entity.cityEn})`, 'zh-Hant': `（見歸里之瀧・${entity.state}${entity.city}）` })}</span>
         </h1>
         <p class="hero__sub">{t(site.tagline)}</p>
         <p class="hero__lead">{t(site.intro)}</p>

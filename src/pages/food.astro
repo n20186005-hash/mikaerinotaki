@@ -6,8 +6,8 @@ import { nearFalls, karatsuFood } from '../data/food';
 import { entity } from '../data/entity';
 ---
 <Base
-  title={`${entity.nameWithVariant} 周辺のランチ・食事処｜川魚・豆腐・相知の味`}
-  description={`${entity.fullName}（見返りの滝）周辺で食べられるランチをタイプ別に案内。滝そばの川魚料理、相知の豆腐料理、唐津まで足をのばす呼子のイカ・佐賀牛・唐津バーガーまで。営業時間は変わるため事前確認を。`}
+  title={`${entity.fullName}周辺のランチ｜相知の食事処・川魚料理・唐津グルメ`}
+  description={`${entity.fullName}周辺で食べられるランチをタイプ別に案内。滝そばの川魚料理、相知の豆腐料理、唐津まで足をのばす呼子のイカ・佐賀牛・唐津バーガーまで。距離・アクセス・営業情報は変わるため事前確認を。`}
   active="/food"
   crumb="周辺グルメ"
 >
@@ -28,6 +28,7 @@ import { entity } from '../data/entity';
         <strong>「どんな種類の店がどの範囲にあるか」</strong>をまとめています。営業日・営業時間・予約は変わることがあるため、お出かけ前の電話確認がおすすめです。
         <br />{entity.variantNote.ja}
       </div>
+      <p style="font-size:.82rem;color:rgba(41,49,46,.55);margin:-10px 0 26px">掲載情報の最終確認：2026年10月14日。営業状況は変わりやすいため、お出かけ前の電話確認をおすすめします。</p>
       {nearFalls.map((p) => <FoodCard place={p} />)}
     </div>
   </section>

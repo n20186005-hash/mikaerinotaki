@@ -16,8 +16,8 @@ const c = common[locale];
 
 const meta = {
   ja: {
-    title: `${entity.nameWithVariant} のアクセス・駐車場｜電車・バス・車・タクシーの行き方`,
-    description: `${entity.state}${entity.city}の${entity.fullName}（見返りの滝）への行き方まとめ。唐津IC・多久ICから車、JR相知駅からタクシー、福岡空港・佐賀空港からのルート、駐車場の場所と台数、あじさい祭り期間の交通規制・シャトルまで。`,
+    title: `${entity.fullName}の駐車場・アクセス｜無料駐車場・料金・相知駅からの行き方`,
+    description: `${entity.state}${entity.city}の${entity.fullName}への行き方まとめ。無料の常設駐車場（清流荘前・都荘前・蛍橋前）の場所と台数、あじさい祭り期間の有料臨時駐車場、JR相知駅からのタクシー、唐津IC・多久ICからの車ルートまで。`,
     crumb: 'アクセス・駐車場',
     headTitle: 'アクセス・駐車場',
     headLead: '相知駅・唐津IC・多久ICからの行き方と、駐車場の情報。通常期とあじさい祭り期間で運用が変わる点も整理しました。',
@@ -184,7 +184,9 @@ const m = meta[locale];
           </tbody>
         </table>
       </div>
+      <p style="margin-top:16px">{L({ ja: '通常期の常設駐車場（清流荘前・都荘前・蛍橋前）は無料で利用できます（台数に限りがあります）。あじさい祭り期間は、臨時駐車場が有料となる場合があります。', en: 'The regular-season permanent lots (Seiryuso-mae, Tosou-mae, Hotaribashi-mae) are free to use (spaces limited). During the Hydrangea Festival, temporary parking may be paid.', 'zh-Hant': '平常期的常設停車場（清流莊前、都莊前、螢橋前）免費使用（車位有限）。繡球花祭期間，臨時停車場可能收費。' }, locale)}</p>
       <p style="font-size:.84rem;color:rgba(41,49,46,.6);margin-top:12px">{L({ ja: '※台数は目安です。あじさい祭り期間は運用が変わります。', en: '* Capacities are approximate; operations change during the festival.', 'zh-Hant': '※車位為概估，繡球花祭期間動線會改變。' }, locale)}</p>
+      <p style="font-size:.82rem;color:rgba(41,49,46,.55);margin-top:10px">{L({ ja: '掲載情報の最終確認：2026年10月14日。最新の開花・交通規制情報は唐津観光協会の公式案内をご確認ください。', en: 'Last checked: 14 Oct 2026. For the latest bloom & traffic-control info, see the Karatsu Tourism Association notice.', 'zh-Hant': '資料最後確認：2026年10月14日。最新花況與交通管制請見唐津觀光協會官方公告。' }, locale)}</p>
     </div>
   </section>
 

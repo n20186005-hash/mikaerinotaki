@@ -11,6 +11,8 @@ export interface FoodPlace {
   name: Localized;
   sub: Localized;
   desc: Localized;
+  /** 滝からの目安距離・所要（任意） */
+  distance?: Localized;
   pills: FoodPill[];
 }
 
@@ -25,6 +27,7 @@ export const nearFalls: FoodPlace[] = [
       en: 'Mostly inn restaurants near the trail. Known for carp sashimi and river-fish dishes. Whether dining-only is possible and opening hours change often — call ahead.',
       'zh-Hant': '多為瀑布步道附近的旅宿附設餐廳，以鯉魚刺身與河魚料理聞名。是否供單點、營業時間常變動，請先電話確認。',
     },
+    distance: { ja: '滝の遊歩道すぐそば（徒歩すぐ）', en: 'Right by the trail (short walk)', 'zh-Hant': '瀑布步道旁（步行即達）' },
     pills: [
       { text: { ja: '川魚料理', en: 'River fish', 'zh-Hant': '河魚料理' }, warn: false },
       { text: { ja: '要事前確認', en: 'Call ahead', 'zh-Hant': '請先確認' }, warn: true },
@@ -41,6 +44,7 @@ export const nearFalls: FoodPlace[] = [
       en: 'Arito town has tofu and soy-product shops using local soybeans. Tofu, soy milk and bean sweets also make good souvenirs. Many are small with irregular days off — check before visiting.',
       'zh-Hant': '相知市區有使用在地大豆的豆腐與豆製品店。豆腐、豆漿與豆類甜點也很適合當伴手禮。多為小店且可能有公休日，請先確認。',
     },
+    distance: { ja: '滝から車で約5分・相知市街', en: '~5 min drive from the falls (Arito town)', 'zh-Hant': '瀑布開車約5分・相知市區' },
     pills: [
       { text: { ja: '豆腐・豆スイーツ', en: 'Tofu & soy sweets', 'zh-Hant': '豆腐・豆甜點' }, warn: false },
       { text: { ja: '定休日あり', en: 'Irregular off-days', 'zh-Hant': '有公休日' }, warn: true },
@@ -57,6 +61,7 @@ export const nearFalls: FoodPlace[] = [
       en: 'There are other lodgings and shops around the falls. Status changes often — call before going.',
       'zh-Hant': '瀑布周邊還有其他可用餐的旅宿與店家。營業狀況常變動，前往前請先電話確認。',
     },
+    distance: { ja: '滝周辺（店舗による）', en: 'Around the falls (varies by shop)', 'zh-Hant': '瀑布周邊（依店家而異）' },
     pills: [
       { text: { ja: '要事前確認', en: 'Call ahead', 'zh-Hant': '請先確認' }, warn: true },
       { text: { ja: '川沿い', en: 'Riverside', 'zh-Hant': '沿溪' }, warn: false },

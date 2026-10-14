@@ -15,8 +15,8 @@ const t = (o: Localized) => L(o, locale);
 
 const meta = {
   ja: {
-    title: `${entity.nameWithVariant} 周辺のランチ・食事処｜川魚・豆腐・相知の味`,
-    description: `${entity.fullName}（見返りの滝）周辺で食べられるランチをタイプ別に案内。滝そばの川魚料理、相知の豆腐料理、唐津まで足をのばす呼子のイカ・佐賀牛・唐津バーガーまで。営業時間は変わるため事前確認を。`,
+    title: `${entity.fullName}周辺のランチ｜相知の食事処・川魚料理・唐津グルメ`,
+    description: `${entity.fullName}周辺で食べられるランチをタイプ別に案内。滝そばの川魚料理、相知の豆腐料理、唐津まで足をのばす呼子のイカ・佐賀牛・唐津バーガーまで。距離・アクセス・営業情報は変わるため事前確認を。`,
     crumb: '周辺グルメ',
     headTitle: '周辺グルメ',
     headLead: '滝の周辺は飲食店が多くありません。だからこそ、滝のすぐそばで味わえるお店と、唐津まで足を延ばす“ついでグルメ”を分けてご案内します。',
@@ -52,6 +52,7 @@ const m = meta[locale];
         <strong>{t({ ja: '方針：', en: 'Our policy: ', 'zh-Hant': '原則：' })}</strong>{t({ ja: '当サイトは非営利の解説サイトです。特定の店舗名は紹介せず、「どんな種類の店がどの範囲にあるか」をまとめています。営業日・営業時間・予約は変わることがあるため、お出かけ前の電話確認がおすすめです。', en: 'This is a non-profit guide. We do not name specific shops — we summarise what kinds of places exist and where. Days, hours and reservations change, so a quick call before visiting is wise.', 'zh-Hant': '本站為非營利解說站，不介紹特定店名，僅整理「有哪些類型的店、落在哪些範圍」。營業日、時段與是否需預約常變動，建議出發前電話確認。' })}
         <br />{t(entity.variantNote)}
       </div>
+      <p style="font-size:.82rem;color:rgba(41,49,46,.55);margin:-10px 0 26px">{t({ ja: '掲載情報の最終確認：2026年10月14日。営業状況は変わりやすいため、お出かけ前の電話確認をおすすめします。', en: 'Last checked: 14 Oct 2026. Status changes often — a call before visiting is wise.', 'zh-Hant': '資料最後確認：2026年10月14日。營業狀況常變動，建議出發前電話確認。' })}</p>
       {nearFalls.map((p) => <FoodCard place={p} locale={locale} />)}
     </div>
   </section>

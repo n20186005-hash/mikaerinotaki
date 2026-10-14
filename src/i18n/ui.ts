@@ -76,6 +76,7 @@ export interface UiStrings {
     credits: string;
     sources: string;
     disclaimer: string;
+    checkedAt: string;
     copyrightSuffix: string;
     seasonNote: string;
   };
@@ -110,7 +111,8 @@ const ui: Record<Locale, UiStrings> = {
       credits: '写真クレジット',
       sources: '情報源',
       disclaimer:
-        '本サイトは見帰りの滝を紹介する独立した旅行ガイドです。見帰りの滝および周辺施設の公式サイトではありません。',
+        '当サイトは、見帰りの滝を訪れる旅行者のために情報をまとめた非公式の観光ガイドです。施設の管理者・行政機関の公式サイトではありません。最新の交通規制・イベント情報は、唐津市および唐津観光協会の公式案内をご確認ください。',
+      checkedAt: '最終確認日：2026年10月14日',
       copyrightSuffix: 'ガイド',
       seasonNote: '季節・開花・交通規制の情報は変わることがあります。',
     },
@@ -143,7 +145,8 @@ const ui: Record<Locale, UiStrings> = {
       credits: 'Photo credits',
       sources: 'Sources',
       disclaimer:
-        'This is an independent travel guide introducing Mikaeri No Taki Falls. It is not the official site of the falls or surrounding facilities.',
+        'This is an unofficial travel guide compiled for visitors to Mikaeri No Taki Falls. It is not the official site of the facility or any administrative body. For the latest traffic control and event info, check the Karatsu City and Karatsu Tourism Association notices.',
+      checkedAt: 'Last checked: 14 Oct 2026',
       copyrightSuffix: ' Guide',
       seasonNote: 'Seasons, blooms and traffic control can change.',
     },
@@ -176,7 +179,8 @@ const ui: Record<Locale, UiStrings> = {
       credits: '照片出處',
       sources: '資料來源',
       disclaimer:
-        '本網站是介紹見歸里之瀧（見帰りの滝）的獨立旅行指南，並非瀑布或周邊設施的官方網站。',
+        '本網站是為造訪見歸里之瀧（見帰りの滝）的旅客整理資訊的非官方旅遊指南，並非管理單位或行政機關的官方網站。最新的交通管制與活動資訊，請見唐津市與唐津觀光協會的官方公告。',
+      checkedAt: '最後確認日：2026年10月14日',
       copyrightSuffix: '指南',
       seasonNote: '季節、開花與交通管制可能變動。',
     },
