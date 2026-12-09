@@ -1,0 +1,41 @@
+---
+import AttractionBasics from '../AttractionBasics.astro';
+import AttractionHeroLinks from '../AttractionHeroLinks.astro';
+import AttractionIntro from '../AttractionIntro.astro';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../PageHead.astro';
+import FAQ from '../FAQ.astro';
+import { localeUrlSafe, type Locale } from '../../i18n/config';
+import type { FaqItem } from '../../data/faq';
+const {locale='ja'}=Astro.props as {locale?:Locale};
+const content={
+ ja:{title:'唐津城｜城下町と唐津湾を望む城のアクセス',description:'唐津城の見どころ、唐津駅からのアクセス、駐車場と訪問前の確認先を紹介。',name:'唐津城',lead:'見帰りの滝から唐津市街へ。城と海、城下町の風景を楽しむ。',history:'海と城下町を見渡す',body:'唐津城は舞鶴城とも呼ばれます。寺沢広高が1602年に築城を始めたと伝わり、現在の天守閣は1966年に完成しました。天守閣では唐津に関する資料を見ながら上がり、最上階から唐津湾や城下町を望めます。唐津観光協会は桜や藤の名所としても紹介しています。',access:'場所とアクセス',route:'唐津市東城内8-1。唐津観光協会によるとJR唐津駅から徒歩約20分。東城内駐車場があります。天守へは石段のほか公園のエレベーターも利用できます。',visit:'公園のエレベーターは天守台までです。天守閣内は階段で上ります。天守閣は12月29～31日休館。城への問い合わせは0955-72-5697です。',faq:'よくある質問',map:'唐津城の地図を開く',official:'唐津城の公式案内',source:'唐津観光協会の案内',back:'周辺コースへ',alt:'唐津城の天守と石垣'},
+ en:{title:'Karatsu Castle | Access and views over Karatsu Bay',description:'Explore Karatsu Castle, its views, access from Karatsu Station, parking and official visitor information.',name:'Karatsu Castle',lead:'Continue from Mikaeri Falls to the castle town for views of the coast and Karatsu Bay.',history:'A castle above the bay',body:'Karatsu Castle is also known as Maizuru Castle. Tradition dates the start of Terasawa Hirotaka’s castle to 1602. The present keep was completed in 1966. The Karatsu Tourism Association describes exhibits on Karatsu inside the keep and views of the bay and town from its upper floor. It also highlights the castle for cherry blossoms and wisteria.',access:'Location and access',route:'8-1 Higashijonai, Karatsu. The tourism association lists a walk of about 20 minutes from JR Karatsu Station. Higashijonai parking is available. Steps and a park elevator provide ways up to the castle.',visit:'The park lift serves the outdoor upper terrace. Inside the keep, the floors are reached by stairs. The keep closes December 29–31. Castle enquiries: 0955-72-5697.',faq:'Frequently asked questions',map:'Open the Karatsu Castle map',official:'Official castle information',source:'Karatsu Tourism Association guide',back:'Area itineraries',alt:'Karatsu Castle keep and stone walls'},
+ 'zh-Hant':{title:'唐津城｜眺望唐津灣的城與交通',description:'介紹唐津城看點、唐津站交通、停車與出發前官方資訊。',name:'唐津城',lead:'從見返瀑布前往唐津市區，欣賞城、海與城下町風景。',history:'眺望海灣與城下町',body:'唐津城又稱舞鶴城，相傳寺澤廣高於 1602 年開始築城，現有天守閣於 1966 年落成。唐津觀光協會介紹，天守閣內展示與唐津相關的資料，頂層可眺望唐津灣與城下町；這裡也以櫻花和紫藤聞名。',access:'地點與交通',route:'地址為唐津市東城內8-1。唐津觀光協會列出從 JR 唐津站步行約20分鐘；設有東城內停車場。上城除了石階，也可使用公園電梯。',visit:'公園電梯可到戶外天守台；天守閣內各層需走樓梯。天守閣 12 月 29 至 31 日休館。唐津城洽詢電話：0955-72-5697。',faq:'常見問題',map:'開啟唐津城地圖',official:'唐津城官方資訊',source:'唐津觀光協會介紹',back:'返回周邊行程',alt:'唐津城天守閣與石牆'},
+} as const; const c=content[locale];
+const liftNotice = {
+  ja: '舞鶴公園の屋外エレベーターは2026年12月29～31日と、改修工事のため2027年1月4日～2月25日に停止します。停止期間中は石段で天守台へ上がります。',
+  en: 'The outdoor Maizuru Park lift is out of service December 29–31, 2026, and January 4–February 25, 2027 for renovation. The stone steps lead to the upper terrace while the lift is closed.',
+  'zh-Hant': '舞鶴公園室外電梯於 2026 年 12 月 29 至 31 日停運，並於 2027 年 1 月 4 日至 2 月 25 日因整修停運。停運期間可循石階上天守台。',
+} as const;
+const faqs:FaqItem[]=[
+ {q:{ja:'唐津城はどこですか？',en:'Where is Karatsu Castle?', 'zh-Hant':'唐津城在哪裡？'},a:{ja:'佐賀県唐津市東城内8-1にあります。',en:'It is at 8-1 Higashijonai, Karatsu, Saga.', 'zh-Hant':'位於佐賀縣唐津市東城內8-1。'}},
+ {q:{ja:'唐津駅から歩けますか？',en:'Can I walk from Karatsu Station?', 'zh-Hant':'可以從唐津站步行嗎？'},a:{ja:'唐津観光協会はJR唐津駅から徒歩約20分と案内しています。',en:'The tourism association lists a walk of about 20 minutes from JR Karatsu Station.', 'zh-Hant':'唐津觀光協會列出從 JR 唐津站步行約20分鐘。'}},
+ {q:{ja:'駐車場はありますか？',en:'Is parking available?', 'zh-Hant':'有停車場嗎？'},a:{ja:'東城内駐車場があります。料金は訪問前に公式案内をご確認ください。',en:'Higashijonai parking is available. Check current charges in the official information.', 'zh-Hant':'設有東城內停車場；費用請於出發前查看官方資訊。'}},
+ {q:{ja:'城へ階段以外で上がれますか？',en:'Is there an alternative to the steps?', 'zh-Hant':'除了石階還有其他上城方式嗎？'},a:liftNotice},
+ {q:{ja:'城から何が見えますか？',en:'What can I see from the castle?', 'zh-Hant':'從城上可以看到什麼？'},a:{ja:'観光協会は天守最上階から唐津湾や城下町を望めると紹介しています。',en:'The tourism association describes views of Karatsu Bay and the castle town from the keep’s top floor.', 'zh-Hant':'觀光協會介紹，天守閣頂層可眺望唐津灣與城下町。'}},
+ {q:{ja:'開館日や入館料はどこで確認できますか？',en:'Where can I check admission and opening days?', 'zh-Hant':'在哪裡確認開館日與門票？'},a:{ja:'ページ内の唐津城公式案内をご覧ください。',en:'Use the official castle information linked on this page for current details.', 'zh-Hant':'請查看本頁連結的唐津城官方資訊。'}}
+];
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('唐津城 佐賀県唐津市東城内8-1')}&query_place_id=ChIJk2WZ-3Z4ajURR_Cyd8NIKE0`;
+const attraction={'@context':'https://schema.org','@type':'TouristAttraction',name:c.name,description:c.description,url:`https://mikaerinotaki.com${locale==='ja'?'':'/'+locale}/karatsu-castle/`,image:'https://mikaerinotaki.com/images/karatsu-castle.jpg',address:{'@type':'PostalAddress',streetAddress:'東城内8-1',addressLocality:'唐津市',addressRegion:'佐賀県',addressCountry:'JP'},hasMap:map,sameAs:'https://karatsujo.com/'};
+---
+<Base title={c.title} description={c.description} locale={locale} crumb={c.name} faqs={faqs} ogImage="/images/karatsu-castle.jpg">
+<script type="application/ld+json" is:inline set:html={JSON.stringify(attraction)} />
+<PageHead crumb="KARATSU CASTLE" title={c.name} lead={c.lead} locale={locale}><AttractionHeroLinks slug="karatsu-castle" map={map} locale={locale} /></PageHead>
+<section class="section"><div class="wrap">
+<AttractionIntro slug="karatsu-castle" name={c.name} story={c.body} locale={locale} />
+<AttractionBasics slug="karatsu-castle" name={c.name} address="東城内8-1" map={map} source="https://www.city.karatsu.lg.jp/page/4578.html" locale={locale} />
+<figure><img src="/images/karatsu-castle.jpg" width="1040" height="780" alt={c.alt} style="max-width:100%;height:auto" /><figcaption>{{ ja: '写真', en: 'Photo', 'zh-Hant': '照片' }[locale]} · <a href="https://commons.wikimedia.org/wiki/File:Karatsu_Castle.jpg">MC MasterChef / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption></figure>
+<h2>{c.access}</h2><p>{c.route}</p><p>{c.visit}</p><p>{liftNotice[locale]} <a href="https://karatsujo.com/news/detail/?slug=news-20261126-160943-d4cc86">{{ ja: '工事のお知らせ', en: 'Lift renovation notice', 'zh-Hant': '電梯施工公告' }[locale]}</a> · <a href="https://www.city.karatsu.lg.jp/page/23342.html">{{ ja: '年末年始の案内', en: 'Holiday schedule', 'zh-Hant': '年末年初公告' }[locale]}</a></p><p><a href={map}>{c.map}</a> · <a href="https://karatsujo.com/">{c.official}</a> · <a href="https://www.karatsu-kankou.jp/spots/detail/181/">{c.source}</a></p>
+<h2>{c.faq}</h2><FAQ items={faqs} locale={locale} /><p><a href={localeUrlSafe('/nearby',locale)}>{c.back} →</a></p>
+</div></section></Base>
