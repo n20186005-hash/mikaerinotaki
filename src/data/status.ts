@@ -23,9 +23,9 @@ export const status: SeasonStatus = {
     { ja: '紅葉', en: 'Foliage', 'zh-Hant': '紅葉' },
   ],
   state: {
-    ja: '散策路は通常開放されています。開花・紅葉・交通規制の最新情報は、唐津観光協会の公式案内をご確認ください。',
-    en: 'The trail is generally open. For the latest bloom, foliage and traffic-control info, check the Karatsu Tourism Association notice.',
-    'zh-Hant': '步道一般開放中。最新花況、紅葉與交通管制，請見唐津觀光協會官方公告。',
+    ja: '遊歩道は現地で通行できる区間だけを歩き、通行止めの手前で引き返してください。大雨や増水時は渓谷に入らず、出発前に唐津観光協会の案内で交通規制を確認してください。',
+    en: 'Use the trail sections open on the day and turn back at any closure. Stay out of the gorge in heavy rain or high water. Check the Karatsu Tourism Association for traffic restrictions before leaving.',
+    'zh-Hant': '請走當天開放的步道，遇到封閉就折返。大雨或溪水上漲時請勿進入溪谷；出發前請至唐津觀光協會網站查看交通管制。',
   },
   checkedAt: {
     ja: '最終確認：2026年10月14日',
