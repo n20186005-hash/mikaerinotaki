@@ -9,11 +9,11 @@ import {localeUrlSafe,type Locale} from '../../i18n/config';
 import type {FaqItem} from '../../data/faq';
 import { planningFaq } from '../../data/visit-faq';
 interface Text {name:string; title:string; description:string; lead:string; story:string; access:string; caution:string; alt:string; faq:Array<[string,string]>}
-export interface Guide {slug:string; image:string; width?:number; height:number; resized?:boolean; credit:string; imageSource:string; license:string; licenseName:string; source:string; query:string; placeId?:string; address:string; texts:Record<Locale,Text>}
+export interface Guide {slug:string; image:string; width?:number; height:number; resized?:boolean; credit:string; imageSource:string; license:string; licenseName:string; source:string; query:string; placeId?:string; mapQuery?:string; address:string; texts:Record<Locale,Text>}
 const {guide,locale='ja'}=Astro.props as {guide:Guide;locale?:Locale};
 const c=guide.texts[locale];const faqs:FaqItem[]=c.faq.map(([q,a])=>({q:{ja:q,en:q,'zh-Hant':q},a:{ja:a,en:a,'zh-Hant':a}}));
 faqs.push(...(planningFaq[guide.slug] ?? []));
-const mapQuery = guide.query.includes(guide.address) ? guide.query : [guide.query, guide.address].join(' ');
+const mapQuery = guide.mapQuery ?? (guide.query.includes(guide.address) ? guide.query : [guide.query, guide.address].join(' '));
 const placeParam = guide.placeId ? `&query_place_id=${encodeURIComponent(guide.placeId)}` : '';
 const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}${placeParam}`;
 const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:c.name,description:c.description,url:`https://mikaerinotaki.com${locale==='ja'?'':'/'+locale}/${guide.slug}/`,image:`https://mikaerinotaki.com/images/${guide.image}`,address:{'@type':'PostalAddress',streetAddress:guide.address,addressLocality:'唐津市',addressRegion:'佐賀県',addressCountry:'JP'},hasMap:map,sameAs:guide.source};
