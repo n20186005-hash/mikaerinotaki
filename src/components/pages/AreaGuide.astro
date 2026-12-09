@@ -27,6 +27,14 @@ const resizedLabel = { ja: '（サイズ調整済み）', en: ' (resized)', 'zh-
 <section class="section"><div class="wrap"><AttractionIntro slug={guide.slug} name={c.name} story={c.story} locale={locale} />
 <AttractionBasics slug={guide.slug} name={c.name} address={guide.address} map={map} source={guide.source} locale={locale} />
 <figure><img src={`/images/${guide.image}`} width={guide.width ?? 1280} height={guide.height} alt={c.alt} style="max-width:100%;height:auto"/><figcaption>{photoLabel} · <a href={guide.imageSource}>{guide.credit} / Wikimedia Commons</a>, <a href={guide.license}>{guide.licenseName}</a>{guide.resized === false ? '' : resizedLabel}.</figcaption></figure>
+{guide.slug === 'nabatake' && (
+  <figure>
+    <img src="/images/nabatake-rice-field.jpg" width="1280" height="960" loading="lazy"
+      alt={{ ja: '菜畑遺跡公園の復元水田', en: 'Reconstructed rice paddy at the Nabatake Site park', 'zh-Hant': '菜畑遺址公園的復原水田' }[locale]}
+      style="max-width:100%;height:auto" />
+    <figcaption><a href="https://commons.wikimedia.org/wiki/File:Nabatake_Site_rice_field.JPG">Pekachu / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>{resizedLabel}.</figcaption>
+  </figure>
+)}
 <h2>{labels.access}</h2><p>{c.access}</p><p>{c.caution}</p><p><a href={map}>{labels.map}</a> · <a href={guide.source}>{labels.source}</a></p><p><a href={map}>{labels.reviews} ↗</a></p>
 {guide.slug === 'kannon-falls' && <p><a href="https://www.asobo-saga.jp/experiences/detail/6447a053-385a-49ca-b684-a60b95470e64">{locale === 'ja' ? '佐賀県観光サイト：遊歩道情報' : locale === 'en' ? 'Saga tourism: trail information' : '佐賀縣觀光網站：步道資訊'}</a> · <a href="https://www.city.karatsu.lg.jp/page/1382.html">{locale === 'ja' ? '唐津市：道路の通行規制' : locale === 'en' ? 'Karatsu City: road restrictions' : '唐津市：道路通行管制'}</a></p>}
 {guide.slug === 'hoto-shrine' && (

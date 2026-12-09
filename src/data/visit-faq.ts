@@ -11,4 +11,14 @@ export const planningFaq: Record<string, FaqItem[]> = {
       a: { ja: '唐津市の案内では、大手口バスセンターから徒歩約5分、JR唐津駅から約10分です。', en: 'Karatsu City gives about five minutes on foot from Oteguchi Bus Center and ten from JR Karatsu Station.', 'zh-Hant': '唐津市列出從大手口巴士中心步行約 5 分鐘，從 JR 唐津站約 10 分鐘。' },
     },
   ],
+  'nagoya-museum': [
+    {
+      q: { ja: '城跡と博物館はどちらを先に回るとよいですか？', en: 'Should I visit the museum or the ruins first?', 'zh-Hant': '先看博物館還是先走城址？' },
+      a: { ja: '初めてなら博物館の2階から。瓦や陣跡の展示を見てから城跡を歩くと、石垣の位置や城の広がりをつかみやすくなります。', en: 'Start upstairs at the museum on your first visit. Seeing the tiles and exhibits about the surrounding camps makes it easier to read the walls and layout when you reach the ruins.', 'zh-Hant': '第一次到訪可先上博物館二樓。看過出土屋瓦和營地展覽，再到城址比較容易辨認石垣位置與城郭範圍。' },
+    },
+    {
+      q: { ja: '黄金の茶室はどの展示で見られますか？', en: 'Where is the Golden Tea Room displayed?', 'zh-Hant': '黃金茶室在哪個展區？' },
+      a: { ja: '館内の常設展示で、史料をもとに再現した茶室を見学できます。', en: 'The reconstruction is part of the permanent exhibition and is based on historical records.', 'zh-Hant': '復原茶室位於常設展，是館方依歷史資料重現的展示。' },
+    },
+  ],
 };
