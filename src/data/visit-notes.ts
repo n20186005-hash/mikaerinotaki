@@ -213,4 +213,89 @@ export const visitNotes: Record<string, VisitNotes> = {
     ],
     photo: { ja: "通りの端から軒と品物を撮り、売り手や商品を近くで撮る前には声をかけます。", en: "Frame awnings and displays from the side of the lane and ask before taking close-ups of a stall or its vendor.", 'zh-Hant': "從街邊拍棚架和商品，近拍攤位或攤販前先詢問。" },
   },
+  'hikiyama-hall': {
+    stewardship: { ja: "唐津市文化振興課が施設を案内しています。祭礼では町を巡る曳山を、展示場では近くから細部まで見ることができます。", en: "Karatsu City’s cultural affairs division provides visitor information. In the hall, details of the festival floats are easier to see than during the procession.", 'zh-Hant': "唐津市文化振興課提供場館資訊。曳山祭時花車巡行市區，平時在展館可以近看細節。" },
+    source: 'https://www.city.karatsu.lg.jp/page/1225.html',
+    walk: [
+      { ja: "市の案内に従って唐津駅横のアルピノ敷地内へ向かいます。", en: "Follow the city’s directions to the Alpino complex by Karatsu Station.", 'zh-Hant': "依市府指引前往唐津站旁的 Alpino 園區。" },
+      { ja: "展示室では、曳山の題材と正面・側面で異なる装飾を見比べます。", en: "Compare the floats’ subjects and look for details that differ between the front and sides.", 'zh-Hant': "進展廳後可比較各車主題，再找正面與側面不同的裝飾。" },
+    ],
+    photo: { ja: "撮影できる場合は、許可された通路から全体と装飾の寄りを別々に撮ります。", en: "Where photography is allowed, take a full view and a detail shot from the designated aisle.", 'zh-Hant': "如允許拍照，可從指定通道分別拍花車全貌與裝飾細節。" },
+  },
+  'kagami-shrine': {
+    stewardship: { ja: "神功皇后の伝承が残る神社です。境内の一ノ宮は、山頂の展望台とは別の訪問先です。", en: "The shrine is associated with a tradition about Empress Jingū. Its Ichinomiya sanctuary is a separate stop from the summit lookout.", 'zh-Hant': "神社與神功皇后的傳說有關。境內的一之宮與山頂展望台是不同的參觀地點。" },
+    source: 'https://www.karatsu-kankou.jp/spots/detail/184/',
+    walk: [
+      { ja: "「鏡神社」停留所側から参道へ向かいます。", en: "Use the Kagami Jinja bus stop for the shrine approach.", 'zh-Hant': "從「鏡神社」巴士站前往參道。" },
+      { ja: "鳥居をくぐり、一ノ宮の正面を見てから境内の案内で他の社殿を確認します。", en: "Pass through the torii, look at the front of Ichinomiya, and consult the precinct signs for the other buildings.", 'zh-Hant': "穿過鳥居後先看一之宮正面，再依境內標示認識其他社殿。" },
+    ],
+    photo: { ja: "参道脇から鳥居と社殿を同じ画面に入れ、参拝の動線を空けます。", en: "From beside the approach, frame the torii and shrine together while keeping the path clear.", 'zh-Hant': "從參道旁把鳥居與社殿一起入鏡，保持參拜動線暢通。" },
+  },
+  'kashibaru-wetland': {
+    stewardship: { ja: "佐賀県は地元住民やボランティアと協力し、樫原湿原の保全を続けています。草刈りや植生の調査は、湧水で育つ湿地の環境を保つ取り組みです。", en: "Saga Prefecture works with residents and volunteers to conserve Kashibaru Wetland. Cutting back vegetation and monitoring plant life help preserve this spring-fed habitat.", 'zh-Hant': "佐賀縣與居民及志工共同保全樫原濕原。除草與植物監測有助維持由湧泉形成的濕地環境。" },
+    source: 'https://www.pref.saga.lg.jp/kiji0037889/index.html',
+    walk: [
+      { ja: "入口の案内で通行できる観察路を確認します。", en: "Check the entrance signs for open viewing paths.", 'zh-Hant': "在入口查看當日開放的觀察路線。" },
+      { ja: "観察路から水面や草の変化を見て、湿地の土には踏み込みません。", en: "Watch the changes in water and vegetation from the path, staying off the wetland soil.", 'zh-Hant': "沿觀察路看水面與植被變化，避免踩進濕地土壤。" },
+    ],
+    photo: { ja: "通路から望遠で植物を撮ると、足元の植生を傷めずに済みます。", en: "Use a longer lens from the path for plant details without trampling the vegetation.", 'zh-Hant': "站在步道上用長焦拍植物細節，避免踩踏植被。" },
+  },
+  'kaze-park': {
+    stewardship: {
+      ja: '唐津市呼子市民センターは公園の管理・案内業務を発注しています。風車のある高台は、加部島から呼子港を見渡せる場所です。',
+      en: 'Karatsu City’s Yobuko Civic Center commissions park maintenance and visitor information. The windmill marks a hilltop overlooking Yobuko Port.',
+      'zh-Hant': '唐津市呼子市民中心負責委託公園管理與導覽工作。高地上的風車是地標，從這裡可俯瞰呼子港。',
+    },
+    source: 'https://www.city.karatsu.lg.jp/site/nyusatsu/list90-204.html',
+    walk: [
+      { ja: '駐車場から園内の案内に沿い、風車のある高台に向かいます。', en: 'Follow the park signs from the car park toward the hill with the windmill.', 'zh-Hant': '從停車場依園內標示走向風車所在的高地。' },
+      { ja: '展望場所では呼子の家並みと港を見てから、視線を沖の玄界灘に移します。', en: 'At the viewpoint, look down over Yobuko’s houses and harbour, then out toward the Genkai Sea.', 'zh-Hant': '到展望處先看呼子的房屋與港灣，再把視線移向外海的玄界灘。' },
+    ],
+    photo: { ja: '展望場所から呼子の家並みを手前に入れ、港の曲線を広めに収めます。', en: 'From the viewpoint, include Yobuko’s rooftops in the foreground and the sweep of the harbour behind them.', 'zh-Hant': '從展望處把呼子的屋頂放在前景，留出港灣曲線的空間。' },
+  },
+  'mount-kagami': {
+    stewardship: { ja: "山頂の施設については唐津市の公園管理係が案内窓口です。平らな山頂からは、唐津湾の海岸線に沿って虹の松原が弧を描く様子が分かります。", en: "Karatsu City’s parks management section handles enquiries about the summit facilities. From the flat summit, look for the Nijinomatsubara pine belt curving around Karatsu Bay.", 'zh-Hant': "唐津市公園管理組是山頂設施的洽詢窗口。站在平坦山頂，可看見虹之松原沿唐津灣海岸線展開的弧形。" },
+    source: 'https://www.city.karatsu.lg.jp/page/4798.html',
+    walk: [
+      { ja: "東唐津駅方面から車で上がる場合は、山頂側の駐車場を目指します。", en: "If driving from Higashi-Karatsu Station, use the summit-side car park as your destination.", 'zh-Hant': "從東唐津站方向開車上山，導航至山頂側停車場。" },
+      { ja: "駐車場から展望台の案内をたどり、湾と市街の位置を見比べます。", en: "Follow the lookout signs from the car park and compare where the bay and town sit in the landscape.", 'zh-Hant': "從停車場依標示走向展望台，比對海灣與市區位置。" },
+    ],
+    photo: { ja: "展望台の柵内から、松林と湾の弧を横長に収めます。", en: "Stay behind the lookout railing and frame the pine belt and curved bay in a wide shot.", 'zh-Hant': "在展望台護欄內以橫幅拍攝松林與海灣弧線。" },
+  },
+  'murozono-shrine': {
+    stewardship: { ja: "参道の石造肥前鳥居は佐賀県指定の文化財です。唐津市の文化財資料には境内の石造物も掲載されています。", en: "The stone Hizen torii is a Saga Prefecture cultural property. Karatsu City’s heritage inventory also lists stone monuments at the shrine.", 'zh-Hant': "參道的石造肥前鳥居是佐賀縣指定文化財，唐津市名錄也記載境內其他石造文物。" },
+    source: 'https://www.city.karatsu.lg.jp/page/3476.html',
+    walk: [
+      { ja: "厳木市民センター前から裏手の参道へ向かいます。", en: "From the Kyuragi Civic Center stop, walk toward the approach behind the centre.", 'zh-Hant': "從嚴木市民中心前站走向中心後方的參道。" },
+      { ja: "鳥居の柱と上部の石材のつなぎ目を見てから、境内へ進みます。", en: "Look at the joints between the columns and upper stones of the torii before continuing into the precinct.", 'zh-Hant': "先看鳥居立柱與上部石材的接合，再走入境內。" },
+    ],
+    photo: { ja: "参道脇から鳥居の全体を撮り、継ぎ目は少し離れて望遠で見ます。", en: "Frame the whole torii from the side of the approach and zoom in on the joins from a distance.", 'zh-Hant': "從參道側面拍鳥居全貌，再用長焦看接合處。" },
+  },
+  'oura-terraces': {
+    stewardship: { ja: "大浦の棚田は伊万里湾を見下ろす耕作地です。展望台の眺めと、農家が使う田や農道の利用範囲を分けて考えます。", en: "Oura is a working rice landscape above Imari Bay. Use the lookout for the view and leave fields and farm access clear.", 'zh-Hant': "大浦是俯瞰伊萬里灣的耕作梯田。請在展望台觀景，保留田地和農路供農家使用。" },
+    source: 'https://www.karatsu-kankou.jp/spots/detail/46',
+    walk: [
+      { ja: "地図の大浦の棚田展望台を目的にし、到着後は現地の駐車案内に従います。", en: "Set the Oura Rice Terrace lookout as your destination and follow local parking signs.", 'zh-Hant': "以大浦梯田展望台為目的地，抵達後依停車標示。" },
+      { ja: "展望台から田の段と湾の輪郭を眺め、農道へ下りずに引き返します。", en: "Compare the steps of the paddies and outline of the bay from the lookout, then retrace your approach.", 'zh-Hant': "從展望台看梯田高低差與海灣輪廓，再沿原路折返。" },
+    ],
+    photo: { ja: "展望台で手前の曲線を描く畦と、奥の湾を一枚に収めます。", en: "Frame the curving paddy ridges in front of Imari Bay from the lookout.", 'zh-Hant': "從展望台將彎曲田埂置於前景，與後方伊萬里灣同框。" },
+  },
+  'tateishi-kannon': {
+    stewardship: { ja: "相知町立石の磨崖仏は洞窟の岩面に彫られています。像の配置を見ると、岩面を生かした祀り方が分かります。", en: "The cliff carvings at Tateishi are cut into the cave rock. Notice the placement of the figures across the stone face.", 'zh-Hant': "立石的磨崖佛直接雕在洞窟岩面上，可觀察諸像如何分布在岩壁間。" },
+    source: 'https://www.karatsu-kankou.jp/sp/spots/detail/209/',
+    walk: [
+      { ja: "相知駅方面から来る場合は、立石観音を目的地にし、現地表示で入口を確認します。", en: "From Ochi Station, set Tateishi Kannon as the destination and identify the entrance from local signs.", 'zh-Hant': "從相知站出發，以立石觀音為目的地，入口依現場標示確認。" },
+      { ja: "公開範囲から中央と左右の像を見比べ、湿った足元や岩肌には近づき過ぎないようにします。", en: "Compare the central and flanking figures from the area open to visitors, keeping clear of wet footing and the rock face.", 'zh-Hant': "在開放區域比較中央與兩側佛像，留意潮濕地面並與岩壁保持距離。" },
+    ],
+    photo: { ja: "立入可能な場所から洞窟の縁も入れて、像と岩の関係を写します。", en: "From the permitted area, include the cave edge to show how the figures sit within the rock.", 'zh-Hant': "從開放區域把洞窟邊緣也拍入，呈現造像與岩壁的關係。" },
+  },
+  'yobuko-atago': {
+    stewardship: { ja: "呼子の愛宕神社は中尾家屋敷近くの高台に向かう石段が目印です。市が紹介する愛宕神社交差点は、両施設を訪ねる際の目印になります。", en: "Yobuko’s Atago Shrine is marked by stone steps near the Nakao Residence. The city’s directions to the residence identify the junction useful for either stop.", 'zh-Hant': "呼子愛宕神社以中尾家屋敷附近向高處延伸的石階為地標。市府的屋敷指引標出了兩處共用的參考路口。" },
+    source: 'https://www.city.karatsu.lg.jp/page/3843.html',
+    walk: [
+      { ja: "国道204号の愛宕神社交差点を目印に、呼子の参道入口へ。", en: "Use the Atago Shrine junction on Route 204 to locate the shrine approach in Yobuko.", 'zh-Hant': "以國道204號愛宕神社路口為地標，步行至呼子的神社參道。" },
+      { ja: "石段の手前で狛犬を見て、足元が乾いていて公開されている場合に進みます。", en: "Look at the guardian lions from the foot of the steps, and continue only if the stairs are open and footing is sound.", 'zh-Hant': "先在石階下看狛犬。階梯開放且腳下安全時再往上走。" },
+    ],
+    photo: { ja: "参道下から狛犬を両側、石段を中央に入れて撮ります。", en: "From below the approach, place the guardian lions on either side of the stairs in the frame.", 'zh-Hant': "從參道下方取景，讓狛犬位於兩側、石階在中央。" },
+  },
 };

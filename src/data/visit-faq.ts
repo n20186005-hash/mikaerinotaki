@@ -21,4 +21,10 @@ export const planningFaq: Record<string, FaqItem[]> = {
       a: { ja: '館内の常設展示で、史料をもとに再現した茶室を見学できます。', en: 'The reconstruction is part of the permanent exhibition and is based on historical records.', 'zh-Hant': '復原茶室位於常設展，是館方依歷史資料重現的展示。' },
     },
   ],
+  'kaze-park': [
+    {
+      q: { ja: '呼子のバスから直接、公園に行けますか？', en: 'Does the bus from Karatsu go straight to the park?', 'zh-Hant': '從唐津搭巴士可直接到公園嗎？' },
+      a: { ja: '昭和バスは呼子の終点まで。加部島の公園へは、事前登録と予約を済ませた乗合タクシー「チョイソコからつ」を利用します。', en: 'The Showa Bus takes you to Yobuko terminus. For the park on Kabe Island, register in advance and reserve a Choisoko Karatsu shared taxi.', 'zh-Hant': '昭和巴士搭到呼子終點。前往加部島公園須先註冊，再預約「チョイソコからつ」共乘計程車。' },
+    },
+  ],
 };
