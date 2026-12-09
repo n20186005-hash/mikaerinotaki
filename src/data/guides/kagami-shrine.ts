@@ -7,6 +7,7 @@ export const guide:Guide={
   "licenseName": "CC BY-SA 4.0",
   "source": "https://www.karatsu-kankou.jp/spots/detail/184/",
   "query": "鏡神社 唐津市",
+  "placeId": "ChIJPYKacrPXQTURskOGatR9k6U",
   "address": "鏡",
   "texts": {
     "ja": {

@@ -8,6 +8,7 @@ export const guide:Guide={
   "licenseName": "CC BY-SA 4.0",
   "source": "https://www.city.karatsu.lg.jp/page/4819.html",
   "query": "曳山展示場 アルピノ 唐津市",
+  "placeId": "ChIJ5yPz8GR4ajURuiYhwno3QwQ",
   "address": "新興町2881-1",
   "texts": {
     "ja": {

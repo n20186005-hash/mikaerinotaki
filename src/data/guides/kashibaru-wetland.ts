@@ -10,6 +10,8 @@ export const guide:Guide={
   "licenseName": "CC BY 3.0",
   "source": "https://www.pref.saga.lg.jp/kiji0037889/index.html",
   "query": "樫原湿原 七山 唐津市",
+  "mapQuery": "樫原湿原 唐津市",
+  "placeId": "ChIJBXPuCVrFQTURfnXRibIXoGE",
   "address": "七山池原字樫原",
   "texts": {
     "ja": {

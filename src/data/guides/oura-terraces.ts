@@ -8,6 +8,8 @@ export const guide:Guide={
   "licenseName": "CC BY 3.0",
   "source": "https://www.karatsu-kankou.jp/spots/detail/46",
   "query": "大浦の棚田 唐津市",
+  "mapQuery": "大浦の棚田 展望台 唐津市",
+  "placeId": "ChIJKz-fBVF8ajURUhb94W3bdrU",
   "address": "肥前町大浦岡",
   "texts": {
     "ja": {

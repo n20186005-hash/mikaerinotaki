@@ -8,6 +8,7 @@ export const guide:Guide={
   "licenseName": "CC BY 3.0",
   "source": "https://www.karatsu-kankou.jp/sp/history_and_culture/detail/203/HistoryAndCulture",
   "query": "室園神社 厳木 唐津市",
+  "mapQuery": "室園神社 唐津",
   "address": "厳木町厳木",
   "texts": {
     "ja": {
