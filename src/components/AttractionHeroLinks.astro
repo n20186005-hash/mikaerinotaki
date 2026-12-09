@@ -1,0 +1,19 @@
+---
+import { openingDetails } from '../data/visit-basics';
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  slug: string;
+  map: string;
+  locale: Locale;
+}
+const { slug, map, locale } = Astro.props;
+const hours = openingDetails[slug]?.hours?.[locale];
+const labels = {
+  ja: { map: 'この場所の地図', reviews: 'Google マップの評価・口コミ' },
+  en: { map: 'View location', reviews: 'Ratings and reviews on Google Maps' },
+  'zh-Hant': { map: '查看景點位置', reviews: 'Google 地圖評分與評論' },
+}[locale];
+---
+{hours && <p>{hours}</p>}
+<p><a href={map}>{labels.map} ↗</a> · <a href={map}>{labels.reviews} ↗</a></p>

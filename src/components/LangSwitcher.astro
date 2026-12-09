@@ -1,5 +1,5 @@
 ---
-import { locales, LOCALE_META, hasTranslation, localeUrlSafe, type Locale } from '../i18n/config';
+import { locales, LOCALE_META, hasTranslation, localeUrl, localeUrlSafe, type Locale } from '../i18n/config';
 import { getUi } from '../i18n/ui';
 
 interface Props {
@@ -22,7 +22,7 @@ const options = locales.filter((l) => l === locale || hasTranslation(l, slug));
   >
     {
       options.map((l) => (
-        <option value={localeUrlSafe(slug, l)} selected={l === locale}>
+        <option value={l === 'ja' ? localeUrl(slug, l) : localeUrlSafe(slug, l)} selected={l === locale}>
           {LOCALE_META[l].label}
         </option>
       ))

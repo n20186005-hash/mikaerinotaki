@@ -17,5 +17,6 @@ const homeHref = localeUrlSafe('', locale);
     <p class="crumbs"><a href={homeHref}>{ui.homeCrumb}</a> / {crumb}</p>
     <h1>{title}</h1>
     <p>{lead}</p>
+    <slot />
   </div>
 </section>

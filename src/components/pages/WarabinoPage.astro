@@ -1,0 +1,38 @@
+---
+import AttractionBasics from '../AttractionBasics.astro';
+import AttractionHeroLinks from '../AttractionHeroLinks.astro';
+import AttractionIntro from '../AttractionIntro.astro';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../PageHead.astro';
+import FAQ from '../FAQ.astro';
+import { localeUrlSafe, type Locale } from '../../i18n/config';
+import type { FaqItem } from '../../data/faq';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const content = {
+ ja: { title:'蕨野の棚田｜石積みの景観とアクセス', description:'唐津市相知町の蕨野の棚田を紹介。石積みの景観、相知駅からのアクセスと訪問のマナー。', name:'蕨野の棚田', lead:'八幡岳の麓に広がる、石垣と田んぼの風景。', history:'石垣がつくる景観', body:'蕨野の棚田は唐津市相知町平山上にあります。唐津観光協会によると、八幡岳の麓に約700枚の棚田が広がり、石垣が特徴です。田は江戸時代から昭和初期にかけて造られました。現地の自然石を人の手で積んだ石垣が斜面を支え、国の重要文化的景観に選定されています。', access:'場所とアクセス', route:'JR唐津線の相知駅からタクシーで約10〜15分が目安です。帰りの車も出発前に手配しておくと安心です。', contact:'問い合わせ先：唐津市相知市民センター 0955-53-7125（唐津観光協会の案内）。', care:'ここは人々が暮らし、農作業を行う場所です。田畑や私有地には入らず、道路や農作業の妨げにならないよう見学しましょう。悪天候の際は訪問を控えてください。', faq:'よくある質問', map:'蕨野の棚田の地図を開く', source:'唐津観光協会の案内', back:'周辺のモデルコースへ', alt:'蕨野の棚田に広がる収穫後の田と石垣' },
+ en: { title:'Warabino Rice Terraces | Stone walls and access', description:'Visit the Warabino rice terraces in Ouchi, Karatsu: stone walls, access from Ouchi Station and respectful visiting.', name:'Warabino Rice Terraces', lead:'A landscape of fields and stone walls at the foot of Mount Hachiman.', history:'A landscape built with stone', body:'The Warabino terraces are in Hirayamagami, Ouchi-machi, Karatsu. The Karatsu Tourism Association describes about 700 fields at the foot of Mount Hachiman, distinguished by their stone walls. The terraces were built between the Edo period and the early Shōwa period. Locally found stones were stacked by hand to hold the slope. Japan has designated the terraces an Important Cultural Landscape.', access:'Location and access', route:'Allow about 10–15 minutes by taxi from Ouchi Station on the JR Karatsu Line. Arrange a return ride before you set out.', contact:'Visitor contact: Karatsu City Ouchi Civic Center, 0955-53-7125, as listed by the tourism association.', care:'This is a living and working farming community. Stay out of fields and private property and avoid obstructing roads or farm work. Postpone your visit in bad weather.', faq:'Frequently asked questions', map:'Open a map of Warabino Rice Terraces', source:'Karatsu Tourism Association guide', back:'Area itineraries', alt:'Harvested fields and stone walls at the Warabino rice terraces' },
+ 'zh-Hant': { title:'蕨野梯田｜石牆景觀與交通', description:'認識唐津市相知町的蕨野梯田、石牆、相知站交通與參觀禮儀。', name:'蕨野梯田', lead:'八幡岳山麓層層展開的田地與石牆景色。', history:'石牆構成的風景', body:'蕨野梯田位於唐津市相知町平山上。唐津觀光協會介紹，八幡岳山麓約有七百片梯田，石牆是其特色；梯田自江戶時代逐步開墾至昭和初期，農人以當地的天然石塊疊成擋土牆。這片梯田獲日本指定為重要文化景觀。', access:'地點與交通', route:'從 JR 唐津線相知站搭計程車約 10 至 15 分鐘。出發前可一併安排回程車輛。', contact:'洽詢：唐津市相知市民中心 0955-53-7125，資料來自唐津觀光協會。', care:'這裡是居民生活與農作的地方。請勿進入農田或私人土地，也不要阻礙道路和農作；天候不佳時暫緩前往。', faq:'常見問題', map:'開啟蕨野梯田地圖', source:'唐津觀光協會介紹', back:'返回周邊行程', alt:'蕨野梯田收穫後的田地與石牆' },
+} as const;
+const c=content[locale];
+const faqs: FaqItem[] = [
+ {q:{ja:'蕨野の棚田はどこですか？',en:'Where are the Warabino terraces?', 'zh-Hant':'蕨野梯田在哪裡？'},a:{ja:'唐津市相知町平山上、八幡岳の麓にあります。',en:'They are in Hirayamagami, Ouchi-machi, Karatsu, at the foot of Mount Hachiman.', 'zh-Hant':'位於唐津市相知町平山上、八幡岳山麓。'}},
+ {q:{ja:'相知駅からどう行きますか？',en:'How do I get there from Ouchi Station?', 'zh-Hant':'如何從相知站前往？'},a:{ja:'JR唐津線の相知駅からタクシーで約10〜15分です。帰りの車も手配しておきましょう。',en:'Allow about 10–15 minutes by taxi from Ouchi Station on the JR Karatsu Line, and arrange the return ride in advance.', 'zh-Hant':'從 JR 唐津線相知站搭計程車約 10 至 15 分鐘，建議先安排回程車輛。'}},
+ {q:{ja:'何が見どころですか？',en:'What distinguishes the terraces?', 'zh-Hant':'梯田有什麼特色？'},a:{ja:'山の斜面に広がる田と、それを支える石垣が特徴です。',en:'Fields spread across the mountain slope, supported by distinctive stone walls.', 'zh-Hant':'山坡上的田地及支撐田地的石牆是特色。'}},
+ {q:{ja:'棚田はどのくらいありますか？',en:'How many fields are there?', 'zh-Hant':'這裡有多少片梯田？'},a:{ja:'唐津観光協会は約700枚と紹介しています。',en:'The Karatsu Tourism Association describes approximately 700 fields.', 'zh-Hant':'唐津觀光協會介紹約有七百片。'}},
+ {q:{ja:'棚田は選定を受けていますか？',en:'Has the landscape been recognized?', 'zh-Hant':'梯田獲得過什麼選定？'},a:{ja:'日本の棚田百選に選ばれています。',en:'It is included among Japan’s 100 selected rice terraces.', 'zh-Hant':'這裡入選日本棚田百選。'}},
+ {q:{ja:'見学のマナーは？',en:'How can I visit respectfully?', 'zh-Hant':'參觀時應注意什麼？'},a:{ja:'農地や私有地に入らず、道路や作業を妨げないようにしましょう。',en:'Keep out of farmland and private property, and leave roads and farm work unobstructed.', 'zh-Hant':'請勿進入農地或私人土地，也不要阻礙道路和農作。'}}
+];
+const map='https://www.google.com/maps/search/?api=1&query=%E8%95%A8%E9%87%8E%E3%81%AE%E6%A3%9A%E7%94%B0%20%E5%94%90%E6%B4%A5%E5%B8%82';
+const attraction={'@context':'https://schema.org','@type':'TouristAttraction',name:c.name,description:c.description,url:`https://mikaerinotaki.com${locale==='ja'?'':'/'+locale}/warabino/`,image:'https://mikaerinotaki.com/images/warabino.jpg',address:{'@type':'PostalAddress',addressLocality:'Karatsu',addressRegion:'Saga',addressCountry:'JP',streetAddress:'相知町平山上'},hasMap:map,sameAs:'https://www.karatsu-kankou.jp/spots/detail/35/'};
+---
+<Base title={c.title} description={c.description} locale={locale} crumb={c.name} faqs={faqs} ogImage="/images/warabino.jpg">
+ <script type="application/ld+json" is:inline set:html={JSON.stringify(attraction)} />
+ <PageHead crumb="WARABINO" title={c.name} lead={c.lead} locale={locale}><AttractionHeroLinks slug="warabino" map={map} locale={locale} /></PageHead>
+ <section class="section"><div class="wrap">
+ <AttractionIntro slug="warabino" name={c.name} story={c.body} locale={locale} />
+<AttractionBasics slug="warabino" name={c.name} address="相知町平山上" map={map} source="https://www.karatsu-kankou.jp/spots/detail/35/" locale={locale} />
+<figure><img src="/images/warabino.jpg" width="1280" height="850" alt={c.alt} style="max-width:100%;height:auto" /><figcaption>{{ ja: "写真", en: "Photo", "zh-Hant": "照片" }[locale]} · <a href="https://commons.wikimedia.org/wiki/File:Warabino_rice_field_terrace_2.jpg">gtknj / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> {{ ja: "（サイズ調整済み）", en: "(resized)", "zh-Hant": "（已調整尺寸）" }[locale]}</figcaption></figure>
+ <h2>{c.access}</h2><p>{c.route}</p><p>{c.contact}</p><p>{c.care}</p>
+ <p><a href={map}>{c.map}</a> · <a href="https://www.karatsu-kankou.jp/spots/detail/35/">{c.source}</a> · <a href="https://www.maff.go.jp/j/nousin/sekkei/museum/m_kakuti/55_warabi/">{{ ja: "農林水産省の文化的景観資料", en: "Ministry of Agriculture cultural landscape guide", "zh-Hant": "日本農林水產省文化景觀資料" }[locale]}</a></p><h2>{c.faq}</h2><FAQ items={faqs} locale={locale} /><p><a href={localeUrlSafe('/nearby',locale)}>{c.back} →</a></p>
+ </div></section>
+</Base>

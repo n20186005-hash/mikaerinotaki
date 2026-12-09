@@ -264,6 +264,8 @@ const homeFaqs = faqs.slice(0, 5);
           <div class="card"><h3>{c.letter} ｜ {t(c.title)}</h3><p>{c.steps.map((s) => t(s)).join(' → ')}</p></div>
         ))}
       </div>
+      <p><a href={localeUrlSafe('/warabino', locale)}>{t({ ja: '蕨野の棚田の見どころとアクセス →', en: 'Explore the Warabino rice terraces →', 'zh-Hant': '蕨野梯田看點與交通 →' })}</a></p>
+      <p><a href={localeUrlSafe('/udono-sekibutsu', locale)}>{t({ ja: '鵜殿石仏群の見どころとアクセス →', en: 'Explore the Udono stone Buddhas →', 'zh-Hant': '鵜殿石佛群看點與交通 →' })}</a></p>
       <div style="margin-top:24px"><a class="btn btn--outline" href={localeUrlSafe('/nearby', locale)}>{t({ ja: 'モデルコースの詳細 →', en: 'Course details →', 'zh-Hant': '行程詳細 →' })}</a></div>
     </div>
   </section>
