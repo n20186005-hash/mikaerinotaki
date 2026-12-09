@@ -12,9 +12,11 @@ export const attractionKinds = {
   forest: { ja: '海岸の松林', en: 'Coastal pine woodland', 'zh-Hant': '海岸松林' },
   bridge: { ja: '道路橋', en: 'Road bridge', 'zh-Hant': '公路橋' },
   market: { ja: '朝市', en: 'Morning market', 'zh-Hant': '早市' },
+  lookout: { ja: '公園・展望地', en: 'Park and viewpoint', 'zh-Hant': '公園與展望地' },
+  wetland: { ja: '湿地・自然保全地域', en: 'Wetland reserve', 'zh-Hant': '濕地保全區' },
 } satisfies Record<string, Localized>;
 
-export const kindBySlug: Record<string, keyof typeof attractionKinds> = { 'udono-sekibutsu': 'ruin', warabino: 'terrace', 'oshima-residence': 'house', 'old-karatsu-bank': 'house', 'takatori-residence': 'house', 'kannon-falls': 'water', 'karatsu-castle': 'house', 'karatsu-library': 'art', 'karatsu-shrine': 'shrine', 'hoto-shrine': 'shrine', 'hizen-nagoya-castle': 'ruin', 'nagoya-museum': 'art', 'kyuragi-roadside': 'stop', 'sayohime-onsen': 'bath', 'nabatake': 'ruin', 'nakao-residence': 'house', 'cape-hado': 'coast', 'nanatsugama': 'coast', 'nijinomatsubara': 'forest', 'yobuko-bridge': 'bridge', 'yobuko-market': 'market' };
+export const kindBySlug: Record<string, keyof typeof attractionKinds> = { 'udono-sekibutsu': 'ruin', warabino: 'terrace', 'oshima-residence': 'house', 'old-karatsu-bank': 'house', 'takatori-residence': 'house', 'kannon-falls': 'water', 'karatsu-castle': 'house', 'karatsu-library': 'art', 'karatsu-shrine': 'shrine', 'hoto-shrine': 'shrine', 'hizen-nagoya-castle': 'ruin', 'nagoya-museum': 'art', 'kyuragi-roadside': 'stop', 'sayohime-onsen': 'bath', 'nabatake': 'ruin', 'nakao-residence': 'house', 'cape-hado': 'coast', 'nanatsugama': 'coast', 'nijinomatsubara': 'forest', 'yobuko-bridge': 'bridge', 'yobuko-market': 'market', 'hikiyama-hall': 'art', 'kagami-shrine': 'shrine', 'kashibaru-wetland': 'wetland', 'kaze-park': 'lookout', 'mount-kagami': 'lookout', 'murozono-shrine': 'shrine', 'oura-terraces': 'terrace', 'tateishi-kannon': 'ruin', 'yobuko-atago': 'shrine' };
 
 interface OpeningDetails {
   hours?: Localized;
@@ -83,5 +85,15 @@ export const openingDetails: Record<string, OpeningDetails> = {
   'yobuko-market': {
     source: 'https://www.karatsu-kankou.jp/sp/spots/detail/52/',
     hours: { ja: '7:30–12:00。元日は休み。出店者によって開店時刻が異なります。', en: '07:30–12:00, except New Year’s Day. Individual stalls open at different times.', 'zh-Hant': '07:30–12:00，元旦休市。各攤開攤時間不同。' },
+  },
+  'hikiyama-hall': {
+    source: 'https://www.city.karatsu.lg.jp/page/4819.html',
+    hours: { ja: '9:00–17:00（最終入館16:40）。12月29–31日休館。', en: '09:00–17:00, last entry 16:40. Closed December 29–31.', 'zh-Hant': '09:00–17:00，最晚 16:40 入館。12 月 29 至 31 日休館。' },
+    fee: { ja: '一般310円、小中学生150円、未就学児無料。', en: '¥310 general admission, ¥150 for primary and junior high students, free for preschool children.', 'zh-Hant': '一般票 310 日圓，中小學生 150 日圓，學齡前兒童免費。' },
+  },
+  'kaze-park': {
+    source: 'https://www.asobo-saga.jp/spots/detail/c9fc8622-77a1-4b3b-aa66-fb75d50e004d',
+    hours: { ja: '施設 9:00–17:00。火曜休館。2026年12月29日～2027年1月3日休館。', en: 'Visitor facility 09:00–17:00. Closed Tuesday and December 29, 2026 through January 3, 2027.', 'zh-Hant': '設施 09:00–17:00。週二休館，2026 年 12 月 29 日至 2027 年 1 月 3 日休館。' },
+    fee: { ja: '入園無料。', en: 'Free park admission.', 'zh-Hant': '免費入園。' },
   },
 };
