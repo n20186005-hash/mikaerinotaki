@@ -43,6 +43,6 @@ export const openingDetails: Record<string, OpeningDetails> = {
   },
   'karatsu-library': {
     source: 'https://www.city.karatsu.lg.jp/site/library/44440.html',
-    hours: { ja: '閲覧室は火～金曜10:00–19:00、土日10:00–18:00。美術ホールは展覧会期間中10:00–18:00。', en: 'Reading rooms: Tuesday–Friday 10:00–19:00, Saturday and Sunday 10:00–18:00. The art hall opens 10:00–18:00 during exhibitions.', 'zh-Hant': '閱覽室週二至週五 10:00–19:00，週六、週日 10:00–18:00。美術展廳於展期開放，時間為 10:00–18:00。' },
+    hours: { ja: '閲覧室は火～金曜10:00–19:00、土日10:00–18:00。美術ホールは展覧会期間中10:00–18:00。2026年12月28日～2027年1月4日休館。', en: 'Reading rooms: Tuesday–Friday 10:00–19:00, Saturday and Sunday 10:00–18:00. The art hall opens 10:00–18:00 during exhibitions. Closed December 28, 2026–January 4, 2027.', 'zh-Hant': '閱覽室週二至週五 10:00–19:00，週六、週日 10:00–18:00。美術展廳於展期開放，時間為 10:00–18:00。2026 年 12 月 28 日至 2027 年 1 月 4 日休館。' },
   },
 };
