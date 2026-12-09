@@ -10,6 +10,7 @@ export const guide:Guide={
   "licenseName": "CC BY-SA 3.0",
   "source": "https://www.karatsu-kankou.jp/spots/detail/63/",
   "query": "観音の滝 七山 唐津市",
+  "placeId": "ChIJ51ZmVLnaQTURb5baCczllsg",
   "address": "七山滝川",
   "texts": {
     "ja": {
@@ -19,7 +20,7 @@ export const guide:Guide={
       "lead": "七山の渓谷にある観音の滝を訪ねる。",
       "story": "観光協会は観音の滝を日本の滝百選、松浦八景の一つと紹介しています。見帰りの滝とは別の、七山にある滝です。",
       "access": "唐津市七山滝川。観光協会は浜玉ICから車で約15分、昭和バス「ななのゆ」停留所から徒歩約25分と案内していますが、道路・遊歩道の規制を出発前に確認してください。",
-      "caution": "佐賀県観光サイトは滝のふもとまでの遊歩道を通行止めと案内しています。唐津市は別途、市道滝ノ観音線の土砂崩れによる通行止めを掲載しています。出発前にそれぞれの最新情報を確認し、当日の通行止めや現地の掲示に従ってください。雨天・増水時は近づかないでください。",
+      "caution": "佐賀県観光サイトは滝のふもとまでの遊歩道を通行止めと案内しています。唐津市は別途、市道滝ノ観音線の土砂崩れによる通行止めを掲載しています。出発前にそれぞれの最新情報を確認し、当日の通行止めや現地の掲示に従ってください。地図のピンは滝の位置です。現地への経路は市の道路情報と案内表示で確認し、雨天・増水時は近づかないでください。",
       "alt": "七山の観音の滝",
       "faq": [
         [
@@ -55,7 +56,7 @@ export const guide:Guide={
       "lead": "Visit a separate waterfall in the Nanayama gorge.",
       "story": "The tourism association lists Kannon Falls among Japan’s selected 100 waterfalls and the eight scenic views of Matsuura. It is in Nanayama, separate from Mikaeri Falls.",
       "access": "Takigawa, Nanayama, Karatsu. The tourism association lists about 15 minutes by car from Hamatama IC, or a 25-minute walk from Nananoyu bus stop; check road and trail restrictions before travelling.",
-      "caution": "Saga’s tourism site reports that the path to the foot of the falls is closed. Separately, Karatsu City lists a landslide closure on the municipal Takino Kannon road. Check both notices before travelling, obey barriers and signs on the day, and stay away in rain or high water.",
+      "caution": "Saga’s tourism site reports that the path to the foot of the falls is closed. Separately, Karatsu City lists a landslide closure on the municipal Takino Kannon road. Check both notices before travelling, obey barriers and signs on the day, and stay away in rain or high water. The map pin marks the falls. Check the city’s road notice and local signs for your approach.",
       "alt": "Kannon Falls in Nanayama",
       "faq": [
         [
@@ -91,7 +92,7 @@ export const guide:Guide={
       "lead": "走訪七山溪谷中的另一處瀑布。",
       "story": "觀光協會介紹觀音瀑布為日本瀑布百選及松浦八景之一；它位於七山，與見返瀑布不同。",
       "access": "唐津市七山瀧川。觀光協會列出從濱玉交流道開車約15分鐘，或從昭和巴士「ななのゆ」站步行約25分鐘；出發前請確認道路與步道管制。",
-      "caution": "佐賀縣觀光網站指出通往瀑布腳下的步道封閉；唐津市另行公告市道滝ノ觀音線因土砂崩落封閉。出發前請分別查閱最新公告，並遵守當日路障與現場告示；雨天或水位上升時請勿靠近。",
+      "caution": "佐賀縣觀光網站指出通往瀑布腳下的步道封閉；唐津市另行公告市道滝ノ觀音線因土砂崩落封閉。出發前請分別查閱最新公告，並遵守當日路障與現場告示；地圖標記為瀑布位置，前往路線請依市道公告與現場指示。雨天或水位上升時請勿靠近。",
       "alt": "七山觀音瀑布",
       "faq": [
         [
