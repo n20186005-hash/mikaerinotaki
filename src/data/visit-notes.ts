@@ -168,4 +168,49 @@ export const visitNotes: Record<string, VisitNotes> = {
     ],
     photo: { ja: "通行を妨げない場所から斜めに構え、主屋の外観と通りの関係を写します。", en: "From a spot clear of traffic, frame the frontage at an angle to show how the house sits on the street.", 'zh-Hant': "在不妨礙通行的位置斜拍主屋，呈現建築與街道的關係。" },
   },
+  'cape-hado': {
+    stewardship: { ja: "唐津市は岬の玄海海中展望塔の案内業務を発注しています。浜辺と塔は利用条件が異なります。", en: "Karatsu City commissions visitor services at the cape’s Genkai Undersea Observation Tower. Check access to the beach and tower separately.", 'zh-Hant': "唐津市委託岬角海中展望塔的導覽服務。海灘和展望塔的開放條件各自確認。" },
+    source: 'https://www.city.karatsu.lg.jp/site/nyusatsu/39478.html',
+    walk: [
+      { ja: "波戸岬バス停から浜への案内に沿って歩きます。", en: "Follow the beach signs from the Cape Hado bus stop.", 'zh-Hant': "從波戶岬巴士站沿標示走向海灘。" },
+      { ja: "浜を見てから、展望塔へ行く場合は営業を確認して公開通路へ。", en: "After the beach, check whether the tower is open before using its public approach.", 'zh-Hant': "看完海灘，若要參觀展望塔，先確認開放再走公共通道。" },
+    ],
+    photo: { ja: "砂浜の端から浜の弧と岬を一緒に収めます。", en: "Frame the sweep of the beach and the headland from dry sand.", 'zh-Hant': "站在乾燥沙地，把弧形海灘與岬角同框。" },
+  },
+  'nanatsugama': {
+    stewardship: { ja: "七ツ釜は国の天然記念物です。唐津市は七ツ釜線の一部区間の通行止めを案内しており、陸からの見学前に確認が必要です。", en: "Nanatsugama is a national natural monument. Karatsu City lists a closure on part of the access road, so check land access before visiting.", 'zh-Hant': "七釜是日本國家天然紀念物。唐津市列有七釜線部分路段封閉，陸路到訪前先確認。" },
+    source: 'https://www.city.karatsu.lg.jp/page/1382.html',
+    walk: [
+      { ja: "陸からの見学は、当日通れる入口を確認してから計画します。", en: "Plan an overland visit only after checking which approach is open that day.", 'zh-Hant': "先核對當日可走的入口，再安排行程。" },
+      { ja: "開いている展望場所から洞口と柱状の岩を見比べます。海から見る場合は呼子発の船の運航を別に確認します。", en: "From an open lookout, compare the cave mouths with the rock columns. For the sea view, check sailings from Yobuko separately.", 'zh-Hant': "從開放展望處比較洞口與柱狀岩壁。想從海上看，另查呼子出發的船班。" },
+    ],
+    photo: { ja: "柵の内側から洞口を横に並べて撮影します。", en: "From behind the railing, frame several cave mouths across the image.", 'zh-Hant': "在護欄內拍攝，讓多個洞口沿畫面橫向排列。" },
+  },
+  'nijinomatsubara': {
+    stewardship: { ja: "国有林の管理者は佐賀森林管理署です。佐賀県や唐津市、住民も保全に参加しています。海岸のクロマツは、潮風から田畑を守るために植えられたと伝わります。", en: "The Saga Forest Management Office manages this national forest, with Saga Prefecture, Karatsu City and residents involved in conservation. The coastal black pines were originally planted to protect fields from salt winds.", 'zh-Hant': "國有林由佐賀森林管理署管理，佐賀縣、唐津市與居民也參與保全。沿海黑松相傳原為保護農田免受海風鹽害而種植。" },
+    source: 'https://www.city.karatsu.lg.jp/page/42113.html',
+    walk: [
+      { ja: "林内へは、現地で歩行者向けに案内されている入口から入ります。", en: "Enter the pine grove at a signed pedestrian access point.", 'zh-Hant': "從有行人指引的入口進入松林。" },
+      { ja: "指定の歩道から、幹の傾きや海岸に沿う樹列を観察します。車道には立ち止まりません。", en: "Follow the marked path and look for leaning trunks and rows of trees along the coast. Keep clear of the carriageway.", 'zh-Hant': "沿指定步道觀察傾斜的樹幹與順海岸延伸的樹列，避免在車道停留。" },
+    ],
+    photo: { ja: "林内の歩道から手前の幹と奥の樹列を重ねると、松林の奥行きが出ます。", en: "From the footpath, put a nearby trunk in front of the receding rows to show the depth of the grove.", 'zh-Hant': "站在步道上，以近處樹幹為前景，讓後方松樹呈現林帶縱深。" },
+  },
+  'yobuko-bridge': {
+    stewardship: { ja: "唐津市が呼子大橋線の補修規制を案内しています。斜張橋の車道と弁天島への遊歩橋は別の構造物です。", en: "Karatsu City publishes repair closures for the bridge road. The cable-stayed road bridge and the footbridge to Benten Island are separate structures.", 'zh-Hant': "唐津市公布呼子大橋線的施工管制。斜張車橋與往弁天島的步行橋是不同構造。" },
+    source: 'https://www.city.karatsu.lg.jp/page/1382.html',
+    walk: [
+      { ja: "車で渡る場合は市の規制情報を確認し、見学は駐車場から始めます。", en: "Check the city’s road notices before driving across, and start sightseeing from a car park.", 'zh-Hant': "開車過橋前查市府道路公告，下車參觀由停車場出發。" },
+      { ja: "公開通路からケーブルと主塔を見て、遊歩橋は入口の表示で通行可否を確かめます。", en: "Look at the cables and towers from a public path and check signs before using the footbridge.", 'zh-Hant': "從公共通道看斜拉索與橋塔，步行橋則先查入口標示。" },
+    ],
+    photo: { ja: "駐車場側の安全な場所から主塔とケーブルを斜めに写します。", en: "From a safe point near the car park, shoot the tower and cables at an angle.", 'zh-Hant': "從停車場旁的安全處斜拍橋塔與斜拉索。" },
+  },
+  'yobuko-market': {
+    stewardship: { ja: "朝市通りでは出店者が魚介、干物や農産物を売ります。店舗ごとに品ぞろえが違うので、一巡してから選ぶと比較できます。", en: "Vendors along the morning-market street sell seafood, dried fish and produce. Walk the lane once to compare what each stall has.", 'zh-Hant': "早市街的攤販售賣海產、魚乾與農產品。可先走一圈，比較各攤當天的品項。" },
+    source: 'https://www.karatsu-kankou.jp/tw/sp/products/detail/52/Products',
+    walk: [
+      { ja: "呼子のバス降車後、朝市通りの入口へ向かいます。", en: "From the Yobuko bus stop, head to the entrance of Morning Market Street.", 'zh-Hant': "抵達呼子巴士站後走向早市街入口。" },
+      { ja: "先に通りを歩いて品を見比べ、買い物は来た道を戻りながら。", en: "Walk the lane to compare stalls, then make your purchases on the way back.", 'zh-Hant': "先走過早市街比較攤位，再沿原路回來選購。" },
+    ],
+    photo: { ja: "通りの端から軒と品物を撮り、売り手や商品を近くで撮る前には声をかけます。", en: "Frame awnings and displays from the side of the lane and ask before taking close-ups of a stall or its vendor.", 'zh-Hant': "從街邊拍棚架和商品，近拍攤位或攤販前先詢問。" },
+  },
 };
