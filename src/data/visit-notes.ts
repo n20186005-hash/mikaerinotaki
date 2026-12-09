@@ -78,4 +78,40 @@ export const visitNotes: Record<string, VisitNotes> = {
     ],
     photo: { ja: "安全な公開場所から滝が見える場合だけ、望遠で岩と水の筋を切り取ります。", en: "If the falls are visible from a safe open area, use a longer lens to frame the water against the rock.", 'zh-Hant': "只有在安全開放處看得到瀑布時，才用長焦拍攝水流與岩面。" },
   },
+  'karatsu-castle': {
+    stewardship: { ja: "唐津市の管理運営評価では、唐津城関連施設の指定管理者は唐津城関連施設マネジメント共同企業体です。", en: "The city’s management review lists the Karatsu Castle Facilities Management Joint Venture as the designated operator for castle-related facilities.", 'zh-Hant': "唐津市管理評估列唐津城相關設施管理共同企業體為相關設施的指定管理者。" },
+    source: 'https://www.city.karatsu.lg.jp/uploaded/attachment/27194.pdf',
+    walk: [
+      { ja: "登城口で石段とエレベーターの案内を確認します。市によると、石段は天守閣まで222段です。", en: "At the entrance, choose the stone stairs or the lift. The city counts 222 stone steps to the keep.", 'zh-Hant': "到登城口可選石階或電梯。市府資料列出通往天守閣的石階共有222級。" },
+      { ja: "舞鶴公園上段で石垣と天守の位置関係を見てから、入館する場合は受付へ進みます。", en: "On the upper terrace of Maizuru Park, look at how the stone base supports the keep, then go to reception if visiting the interior.", 'zh-Hant': "先在舞鶴公園上層觀察石垣與天守的關係，打算入內再前往售票處。" },
+    ],
+    photo: { ja: "天守の外では、広場の歩行範囲から石垣を手前に入れて見上げると、建物と台座を一枚に収められます。", en: "Outside the keep, include the stone base in a low-angle shot from the public plaza.", 'zh-Hant': "在天守外的公共廣場仰拍，把石垣與上方建築一起收進畫面。" },
+  },
+  'karatsu-library': {
+    stewardship: { ja: "唐津市の近代図書館は閲覧施設と美術ホールを備えています。展覧会の会期は図書館の利用日と分けて確認します。", en: "Karatsu City’s modern library combines reading spaces with an art hall. Check exhibition dates separately from library opening days.", 'zh-Hant': "唐津市近代圖書館設有閱覽空間及美術展廳，展期需與圖書館開放日分別確認。" },
+    source: 'https://www.city.karatsu.lg.jp/site/library/3833.html',
+    walk: [
+      { ja: "JR唐津駅の南口から新興町の図書館入口を目指します。", en: "From the south exit of JR Karatsu Station, head to the library entrance in Shinkō-machi.", 'zh-Hant': "從 JR 唐津站南口前往新興町的圖書館入口。" },
+      { ja: "入口で館内案内を見て、閲覧室と美術ホールの行き先を選びます。", en: "Check the entrance directory for the reading rooms and art hall.", 'zh-Hant': "在入口看樓層指引，選擇閱覽室或美術展廳。" },
+    ],
+    photo: { ja: "駅側の歩道から建物の外観を撮り、館内では撮影案内を確認します。", en: "Photograph the exterior from the station-side pavement and check the rules before taking indoor photos.", 'zh-Hant': "可從靠車站的人行道拍外觀，館內拍照先確認規定。" },
+  },
+  'karatsu-shrine': {
+    stewardship: { ja: "唐津神社は戦後、宗教法人として境内を運営しています。神社の由緒によると、寺沢氏が唐津城を築く際、1602年に現在地を社地としました。", en: "Karatsu Shrine has operated as a religious corporation since the postwar period. According to the shrine’s history, the Terasawa clan established it at the present site in 1602 as Karatsu Castle was being built.", 'zh-Hant': "唐津神社戰後以宗教法人身分運作。依神社沿革，寺澤氏於1602年建造唐津城時，選定現址為社地。" },
+    source: 'https://www.karatsu-jinja.org/about',
+    walk: [
+      { ja: "JR唐津駅から南城内へ歩き、鳥居のある入口を目印にします。", en: "Walk from JR Karatsu Station to Minami-jonai and look for the torii at the entrance.", 'zh-Hant': "從 JR 唐津站步行至南城內，以入口鳥居為地標。" },
+      { ja: "参道から拝殿を見て、祭礼中は係員の案内に従います。", en: "See the worship hall from the approach and follow staff directions during festivals.", 'zh-Hant': "從參道觀察拜殿，祭典期間依工作人員指引。" },
+    ],
+    photo: { ja: "参道の脇から拝殿を正面寄りに構え、中央の通路を空けます。", en: "Frame the worship hall from one side of the approach, leaving the centre clear.", 'zh-Hant': "從參道一側拍攝拜殿，保留中央通道。" },
+  },
+  'hoto-shrine': {
+    stewardship: { ja: "高島の守り神として野崎隠岐守綱吉を祀る神社です。島への船の帰便を先に確認すると安心です。", en: "The shrine honours Nozaki Tsunayoshi as Takashima’s guardian. Check your return sailing before setting out on the island.", 'zh-Hant': "神社祭祀高島的守護者野崎綱吉。登島前先確認回程船班。" },
+    source: 'https://www.karatsu-kankou.jp/sp/history_and_culture/detail/182/HistoryAndCulture',
+    walk: [
+      { ja: "高島の船着場から宝当神社の表示をたどります。", en: "From Takashima pier, follow signs to Hoto Shrine.", 'zh-Hant': "從高島碼頭沿標示前往寶當神社。" },
+      { ja: "境内では参拝の列と脇の通路を見分け、列を横切らずに進みます。", en: "At the shrine, keep the worship queue clear and use the side path where marked.", 'zh-Hant': "進入境內後留意參拜隊伍，依標示走側邊通道。" },
+    ],
+    photo: { ja: "入口側の公開範囲から社殿を撮り、参拝者が入らない構図にします。", en: "Frame the shrine building from the public entrance area without including worshippers.", 'zh-Hant': "從入口開放區拍攝社殿，避開入鏡的參拜者。" },
+  },
 };
