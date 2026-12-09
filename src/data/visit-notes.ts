@@ -114,4 +114,58 @@ export const visitNotes: Record<string, VisitNotes> = {
     ],
     photo: { ja: "入口側の公開範囲から社殿を撮り、参拝者が入らない構図にします。", en: "Frame the shrine building from the public entrance area without including worshippers.", 'zh-Hant': "從入口開放區拍攝社殿，避開入鏡的參拜者。" },
   },
+  'hizen-nagoya-castle': {
+    stewardship: { ja: "佐賀県立名護屋城博物館は城跡の発掘と保存整備を紹介しています。1591年に築城が始まり、現在は石垣や御殿の礎石跡から規模を読み取れます。", en: "The Saga Prefectural Nagoya Castle Museum documents excavation and conservation. Construction began in 1591, and the walls and palace foundations show the scale of the former complex.", 'zh-Hant': "佐賀縣立名護屋城博物館介紹遺址發掘與保存。城於1591年起建，今天可從石垣與御殿基址看出當年規模。" },
+    source: 'https://saga-museum.jp/nagoya/nagoya-castle/nagoya.html',
+    walk: [
+      { ja: "博物館側から三ノ丸へ向かい、坂や足元の状態を確かめます。", en: "From the museum, head toward Sannomaru and check the slope and footing.", 'zh-Hant': "從博物館往三之丸，注意坡道及地面狀況。" },
+      { ja: "本丸では御殿跡の表示と天守台を見て、開放中の道を博物館へ戻ります。", en: "At Honmaru, look for the palace outline and keep platform, then return to the museum by an open path.", 'zh-Hant': "到本丸看御殿平面標示與天守台，再循開放道路返回博物館。" },
+    ],
+    photo: { ja: "公開通路から石垣の角を斜めに撮ると、段の高さが伝わります。", en: "From the visitor path, shoot a wall corner diagonally to show the height of the tiers.", 'zh-Hant': "站在開放步道斜拍石垣轉角，可呈現層級高差。" },
+  },
+  'nagoya-museum': {
+    stewardship: { ja: "佐賀県立の博物館です。常設展示では名護屋城跡を手がかりに、日本列島と朝鮮半島の交流や戦争の歴史を紹介しています。", en: "Saga Prefecture operates the museum. Its permanent exhibition uses the castle site to explore exchange and conflict between Japan and the Korean Peninsula.", 'zh-Hant': "這座博物館由佐賀縣設立。常設展以名護屋城遺址為線索，介紹日本列島與朝鮮半島的交流及戰爭歷史。" },
+    source: 'https://saga-museum.jp/nagoya/exhibition/permanent.html',
+    walk: [
+      { ja: "2階の常設展示で、出土した瓦と陶磁器から城と陣跡の姿を読み取ります。", en: "Start on the second floor with excavated tiles and ceramics from the castle and the commanders’ camps.", 'zh-Hant': "先到二樓常設展，看城址與武將營地出土的屋瓦和陶瓷。" },
+      { ja: "黄金の茶室の再現と展示解説を見てから、時間と天候が許せば隣の城跡へ向かいます。", en: "See the reconstructed Golden Tea Room and its interpretation, then continue to the adjacent ruins if time and weather allow.", 'zh-Hant': "看完復原的黃金茶室與說明，有時間且天候合適時再走訪鄰近城址。" },
+    ],
+    photo: { ja: "屋外では一般通路から館の外観を撮影できます。展示室では作品ごとの撮影表示を確認してください。", en: "For an exterior shot, use the public approach. In the galleries, check the photography signs for each display.", 'zh-Hant': "拍建築外觀可站在公共通道，展廳內請查看各展品的拍攝標示。" },
+  },
+  'kyuragi-roadside': {
+    stewardship: { ja: "唐津市は、特産品展示販売施設の2025年4月からの指定管理者候補に株式会社風のふるさと館を選定しました。屋外の佐用姫像は到着時の目印です。", en: "Karatsu City selected Kaze no Furusato-kan Co. as the designated operator candidate for the local produce hall’s term starting in April 2025. The outdoor Sayohime statue marks the stop.", 'zh-Hant': "唐津市選定風之故鄉館公司為特產展售設施自2025年4月起的指定管理候選者。戶外佐用姬像是抵達時的地標。" },
+    source: 'https://www.city.karatsu.lg.jp/page/26108.html',
+    walk: [
+      { ja: "駐車場から車両の動線を避けて売店入口へ向かいます。", en: "From the car park, use the marked pedestrian approach to the shop.", 'zh-Hant': "從停車場沿行人動線前往商店入口。" },
+      { ja: "売店で地元の加工品を見て、屋外に戻ったら佐用姫像を確認します。", en: "Browse the local produce and preserved foods, then look for the statue on your way out.", 'zh-Hant': "先看店內地方農產與加工品，再到戶外找佐用姬像。" },
+    ],
+    photo: { ja: "車の通路から離れた位置で、佐用姫像と施設名を一緒に写します。", en: "From clear of traffic, frame the Sayohime statue with the station sign.", 'zh-Hant': "避開車道，把佐用姬像與設施招牌一起入鏡。" },
+  },
+  'sayohime-onsen': {
+    stewardship: { ja: "唐津市は2025年4月からの指定管理者候補に株式会社創裕を選定しました。温泉には大浴場のほか、家族風呂などがあります。", en: "Karatsu City selected Sōyū as its designated management candidate for the term starting in April 2025. The hot spring offers a communal bath and family baths.", 'zh-Hant': "唐津市選定創裕公司為2025年4月起的指定管理候選者。溫泉設公共浴場，也有家庭浴池等設施。" },
+    source: 'https://www.city.karatsu.lg.jp/page/26106.html',
+    walk: [
+      { ja: "JR厳木駅から牧瀬の温泉入口へ。徒歩の場合は明るい時間帯に往復の道を確認します。", en: "From JR Kyuragi Station, head to the bathhouse in Makise. If walking, check the route for both legs in daylight.", 'zh-Hant': "從 JR 嚴木站前往牧瀨的溫泉入口，步行建議趁天亮確認往返路線。" },
+      { ja: "受付で利用したい浴室の空きと利用方法を聞いてから進みます。", en: "At reception, ask how to use the bath you want and check whether it is available.", 'zh-Hant': "到櫃檯後先問想使用的浴池如何使用、是否有空位。" },
+    ],
+    photo: { ja: "旅の記録は建物の外の看板で。浴室と脱衣所では撮影を控えます。", en: "Use the outdoor sign for a trip photo and keep cameras out of baths and changing rooms.", 'zh-Hant': "旅行紀錄可拍室外招牌，浴場與更衣室請勿拍攝。" },
+  },
+  'nabatake': {
+    stewardship: { ja: "唐津市の資料では、出土品を展示する末盧館の指定管理者は唐津市文化事業団です。", en: "Karatsu City lists the Karatsu City Cultural Foundation as the designated operator of Matsurokan, the museum that displays finds from the site.", 'zh-Hant': "唐津市資料列唐津市文化事業團為末盧館的指定管理者。館內展示遺址出土文物。" },
+    source: 'https://www.city.karatsu.lg.jp/page/38538.html',
+    walk: [
+      { ja: "まず末盧館で炭化米と石庖丁を見て、稲作に使った道具を確認します。", en: "Start with the carbonised rice and stone harvesting tools in Matsurokan to see how people worked the fields.", 'zh-Hant': "先到末盧館看炭化米與石製收割工具，了解早期稻作。" },
+      { ja: "次に遺跡公園の復元水田と竪穴住居を見比べ、田と暮らしの近さを確かめます。", en: "Continue to the reconstructed paddies and pit dwellings in the site park to see how close homes were to the fields.", 'zh-Hant': "接著到遺址公園看復原水田與豎穴住居，觀察耕地與居住空間的關係。" },
+    ],
+    photo: { ja: "園路から、復元水田の区画と畦が見える角度を選びます。", en: "From the park path, frame the ridges dividing the reconstructed paddy.", 'zh-Hant': "從公園步道取景，收進復原水田與分隔田區的田埂。" },
+  },
+  'nakao-residence': {
+    stewardship: { ja: "唐津市の管理運営評価では呼子鯨組が指定管理者です。県指定重要文化財の主屋は、捕鯨で栄えた呼子の町家建築を伝えています。", en: "Karatsu City’s management review names the Yobuko Kujiragumi as designated operator. The protected main house preserves the form of a merchant home from Yobuko’s whaling era.", 'zh-Hant': "唐津市的管理評估列呼子鯨組為指定管理者。列為縣級重要文化財的主屋保留了呼子捕鯨時代的町家格局。" },
+    source: 'https://www.city.karatsu.lg.jp/page/38538.html',
+    walk: [
+      { ja: "国道204号の愛宕神社交差点を目印に屋敷の入口へ。車は近隣の有料駐車場を利用します。", en: "Use the Atago Shrine junction on Route 204 to find the entrance. Drivers can use nearby paid parking.", 'zh-Hant': "以國道204號的愛宕神社路口為地標，自駕可使用附近收費停車場。" },
+      { ja: "通りから主屋の間口を見てから、公開範囲で町家の奥行きを確かめます。", en: "Look at the frontage from the street, then follow the public route inside to see the depth of the townhouse.", 'zh-Hant': "先從街上看主屋門面，再沿室內開放動線觀察町家的縱深。" },
+    ],
+    photo: { ja: "通行を妨げない場所から斜めに構え、主屋の外観と通りの関係を写します。", en: "From a spot clear of traffic, frame the frontage at an angle to show how the house sits on the street.", 'zh-Hant': "在不妨礙通行的位置斜拍主屋，呈現建築與街道的關係。" },
+  },
 };

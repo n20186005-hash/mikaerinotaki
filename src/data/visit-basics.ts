@@ -6,9 +6,11 @@ export const attractionKinds = {
   water: { ja: '滝・渓谷', en: 'Waterfall and gorge', 'zh-Hant': '瀑布與溪谷' },
   shrine: { ja: '神社', en: 'Shinto shrine', 'zh-Hant': '神社' },
   art: { ja: '展示・文化施設', en: 'Museum or cultural venue', 'zh-Hant': '展覽與文化設施' },
+  bath: { ja: '日帰り温泉', en: 'Day-use hot spring', 'zh-Hant': '日歸溫泉' },
+  stop: { ja: '道の駅・物産館', en: 'Roadside station and produce hall', 'zh-Hant': '道路休息站與特產館' },
 } satisfies Record<string, Localized>;
 
-export const kindBySlug: Record<string, keyof typeof attractionKinds> = { 'udono-sekibutsu': 'ruin', warabino: 'terrace', 'oshima-residence': 'house', 'old-karatsu-bank': 'house', 'takatori-residence': 'house', 'kannon-falls': 'water', 'karatsu-castle': 'house', 'karatsu-library': 'art', 'karatsu-shrine': 'shrine', 'hoto-shrine': 'shrine' };
+export const kindBySlug: Record<string, keyof typeof attractionKinds> = { 'udono-sekibutsu': 'ruin', warabino: 'terrace', 'oshima-residence': 'house', 'old-karatsu-bank': 'house', 'takatori-residence': 'house', 'kannon-falls': 'water', 'karatsu-castle': 'house', 'karatsu-library': 'art', 'karatsu-shrine': 'shrine', 'hoto-shrine': 'shrine', 'hizen-nagoya-castle': 'ruin', 'nagoya-museum': 'art', 'kyuragi-roadside': 'stop', 'sayohime-onsen': 'bath', 'nabatake': 'ruin', 'nakao-residence': 'house' };
 
 interface OpeningDetails {
   hours?: Localized;
@@ -44,5 +46,29 @@ export const openingDetails: Record<string, OpeningDetails> = {
   'karatsu-library': {
     source: 'https://www.city.karatsu.lg.jp/site/library/44440.html',
     hours: { ja: '閲覧室は火～金曜10:00–19:00、土日10:00–18:00。美術ホールは展覧会期間中10:00–18:00。2026年12月28日～2027年1月4日休館。', en: 'Reading rooms: Tuesday–Friday 10:00–19:00, Saturday and Sunday 10:00–18:00. The art hall opens 10:00–18:00 during exhibitions. Closed December 28, 2026–January 4, 2027.', 'zh-Hant': '閱覽室週二至週五 10:00–19:00，週六、週日 10:00–18:00。美術展廳於展期開放，時間為 10:00–18:00。2026 年 12 月 28 日至 2027 年 1 月 4 日休館。' },
+  },
+  'nagoya-museum': {
+    source: 'https://www.saga-museum.jp/nagoya/',
+    hours: { ja: '9:00–17:00。月曜休館（祝日の場合は翌平日）、12月29日～1月3日休館。', en: '09:00–17:00. Closed Monday or the next weekday if Monday is a public holiday, and December 29–January 3.', 'zh-Hant': '09:00–17:00。週一休館，遇國定假日改為下一個平日，12 月 29 日至 1 月 3 日休館。' },
+    fee: { ja: '入館無料。特別企画展は有料。', en: 'Free general admission. Special exhibitions are ticketed separately.', 'zh-Hant': '免費入館，特別企劃展另行收費。' },
+  },
+  nabatake: {
+    source: 'https://www.city.karatsu.lg.jp/page/1223.html',
+    hours: { ja: '末盧館 9:00–17:00（最終入館16:30）。月曜休館（祝日の場合は翌日）。2026年12月28日～2027年1月4日休館。', en: 'Matsurokan 09:00–17:00, last entry 16:30. Closed Monday or the day after if Monday is a public holiday. Closed December 28, 2026–January 4, 2027.', 'zh-Hant': '末盧館 09:00–17:00，最晚 16:30 入館。週一休館，遇國定假日改為翌日。2026 年 12 月 28 日至 2027 年 1 月 4 日休館。' },
+    fee: { ja: '2027年3月31日まで一般210円・小中学生100円・未就学児無料。4月1日から入館無料。', en: 'Through March 31, 2027: ¥210 general admission, ¥100 for primary and junior high students, free for preschool children. Free from April 1, 2027.', 'zh-Hant': '至 2027 年 3 月 31 日：一般票 210 日圓，中小學生 100 日圓，學齡前免費。2027 年 4 月 1 日起免費。' },
+  },
+  'nakao-residence': {
+    source: 'https://www.city.karatsu.lg.jp/page/3843.html',
+    hours: { ja: '8:45–17:00（最終入館16:30）。水曜休館（祝日の場合は翌日）、12月29日～1月3日休館。', en: '08:45–17:00, last entry 16:30. Closed Wednesday or the day after if Wednesday is a public holiday. Closed December 29–January 3.', 'zh-Hant': '08:45–17:00，最晚 16:30 入館。週三休館，遇國定假日改為翌日。12 月 29 日至 1 月 3 日休館。' },
+    fee: { ja: '2027年3月31日まで一般210円、小中学生100円。4月1日から市外在住者は一般310円・小中高校生150円、市内在住者は一般150円・小中高校生70円。未就学児無料。', en: 'Through March 31, 2027: ¥210 general admission or ¥100 for primary and junior high students. From April 1, admission for non-residents is ¥310 for adults and ¥150 for primary through high school students. Karatsu residents pay ¥150 and ¥70 respectively. Preschool children enter free.', 'zh-Hant': '至 2027 年 3 月 31 日：一般票 210 日圓，中小學生 100 日圓。4 月 1 日起，非唐津市民一般票 310 日圓、中小學生及高中生 150 日圓。唐津市民分別為 150 及 70 日圓。學齡前兒童免費。' },
+  },
+  'kyuragi-roadside': {
+    source: 'https://www.city.karatsu.lg.jp/page/4455.html',
+    hours: { ja: '物産館 8:00–18:00、食堂 11:00–15:00。1月1日・2日休館、食堂は木曜も休み。2026年12月31日は15:00閉館。', en: 'Produce hall 08:00–18:00, dining room 11:00–15:00. Both close January 1–2 and the dining room also closes Thursday. The facility closes at 15:00 on December 31, 2026.', 'zh-Hant': '特產館 08:00–18:00，餐廳 11:00–15:00。1 月 1 至 2 日休館，餐廳週四也休息。2026 年 12 月 31 日 15:00 閉館。' },
+  },
+  'sayohime-onsen': {
+    source: 'https://www.souyu.co.jp/shisetsu/sayohime',
+    hours: { ja: '9:30–21:00（最終受付20:30）。火曜休館（祝日の火曜は営業）。', en: '09:30–21:00, last check-in 20:30. Closed on Tuesdays except public holidays.', 'zh-Hant': '09:30–21:00，最晚 20:30 受理入場。週二休館，遇國定假日照常營業。' },
+    fee: { ja: '一般浴場は中学生以上600円（17:00以降460円）、4歳～小学生300円（17:00以降230円）。貸切風呂・岩盤浴は別料金。', en: 'Public baths cost ¥600 from junior high age (¥460 from 17:00) or ¥300 for children from age four through primary school (¥230 from 17:00). Private baths and the heated-stone room cost extra.', 'zh-Hant': '大眾浴池中學生以上 600 日圓，17:00 起 460 日圓。4 歲至小學生 300 日圓，17:00 起 230 日圓。包廂浴池及岩盤浴另計。' },
   },
 };
