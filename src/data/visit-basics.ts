@@ -8,9 +8,13 @@ export const attractionKinds = {
   art: { ja: '展示・文化施設', en: 'Museum or cultural venue', 'zh-Hant': '展覽與文化設施' },
   bath: { ja: '日帰り温泉', en: 'Day-use hot spring', 'zh-Hant': '日歸溫泉' },
   stop: { ja: '道の駅・物産館', en: 'Roadside station and produce hall', 'zh-Hant': '道路休息站與特產館' },
+  coast: { ja: '海岸景観', en: 'Coastal landscape', 'zh-Hant': '海岸景觀' },
+  forest: { ja: '海岸の松林', en: 'Coastal pine woodland', 'zh-Hant': '海岸松林' },
+  bridge: { ja: '道路橋', en: 'Road bridge', 'zh-Hant': '公路橋' },
+  market: { ja: '朝市', en: 'Morning market', 'zh-Hant': '早市' },
 } satisfies Record<string, Localized>;
 
-export const kindBySlug: Record<string, keyof typeof attractionKinds> = { 'udono-sekibutsu': 'ruin', warabino: 'terrace', 'oshima-residence': 'house', 'old-karatsu-bank': 'house', 'takatori-residence': 'house', 'kannon-falls': 'water', 'karatsu-castle': 'house', 'karatsu-library': 'art', 'karatsu-shrine': 'shrine', 'hoto-shrine': 'shrine', 'hizen-nagoya-castle': 'ruin', 'nagoya-museum': 'art', 'kyuragi-roadside': 'stop', 'sayohime-onsen': 'bath', 'nabatake': 'ruin', 'nakao-residence': 'house' };
+export const kindBySlug: Record<string, keyof typeof attractionKinds> = { 'udono-sekibutsu': 'ruin', warabino: 'terrace', 'oshima-residence': 'house', 'old-karatsu-bank': 'house', 'takatori-residence': 'house', 'kannon-falls': 'water', 'karatsu-castle': 'house', 'karatsu-library': 'art', 'karatsu-shrine': 'shrine', 'hoto-shrine': 'shrine', 'hizen-nagoya-castle': 'ruin', 'nagoya-museum': 'art', 'kyuragi-roadside': 'stop', 'sayohime-onsen': 'bath', 'nabatake': 'ruin', 'nakao-residence': 'house', 'cape-hado': 'coast', 'nanatsugama': 'coast', 'nijinomatsubara': 'forest', 'yobuko-bridge': 'bridge', 'yobuko-market': 'market' };
 
 interface OpeningDetails {
   hours?: Localized;
@@ -70,5 +74,14 @@ export const openingDetails: Record<string, OpeningDetails> = {
     source: 'https://www.souyu.co.jp/shisetsu/sayohime',
     hours: { ja: '9:30–21:00（最終受付20:30）。火曜休館（祝日の火曜は営業）。', en: '09:30–21:00, last check-in 20:30. Closed on Tuesdays except public holidays.', 'zh-Hant': '09:30–21:00，最晚 20:30 受理入場。週二休館，遇國定假日照常營業。' },
     fee: { ja: '一般浴場は中学生以上600円（17:00以降460円）、4歳～小学生300円（17:00以降230円）。貸切風呂・岩盤浴は別料金。', en: 'Public baths cost ¥600 from junior high age (¥460 from 17:00) or ¥300 for children from age four through primary school (¥230 from 17:00). Private baths and the heated-stone room cost extra.', 'zh-Hant': '大眾浴池中學生以上 600 日圓，17:00 起 460 日圓。4 歲至小學生 300 日圓，17:00 起 230 日圓。包廂浴池及岩盤浴另計。' },
+  },
+  'cape-hado': {
+    source: 'https://www.city.karatsu.lg.jp/page/2670.html',
+    hours: { ja: '海中展望塔は4～9月9:00–18:00、10～3月9:00–17:00。荒天時に休館する場合があります。', en: 'Undersea observatory: 09:00–18:00 April–September and 09:00–17:00 October–March. It may close in severe weather.', 'zh-Hant': '海中展望塔 4 至 9 月 09:00–18:00，10 至 3 月 09:00–17:00。天候惡劣時可能休館。' },
+    fee: { ja: '海中展望塔は一般1,000円、小中学生500円、未就学児無料。', en: 'Undersea observatory: ¥1,000 general admission, ¥500 for primary and junior high students, and free for preschool children.', 'zh-Hant': '海中展望塔一般票 1,000 日圓，中小學生 500 日圓，學齡前免費。' },
+  },
+  'yobuko-market': {
+    source: 'https://www.karatsu-kankou.jp/sp/spots/detail/52/',
+    hours: { ja: '7:30–12:00。元日は休み。出店者によって開店時刻が異なります。', en: '07:30–12:00, except New Year’s Day. Individual stalls open at different times.', 'zh-Hant': '07:30–12:00，元旦休市。各攤開攤時間不同。' },
   },
 };
