@@ -1,0 +1,31 @@
+---
+import AttractionBasics from '../AttractionBasics.astro';
+import AttractionHeroLinks from '../AttractionHeroLinks.astro';
+import AttractionIntro from '../AttractionIntro.astro';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../PageHead.astro';
+import FAQ from '../FAQ.astro';
+import {localeUrlSafe,type Locale} from '../../i18n/config';
+import type {FaqItem} from '../../data/faq';
+import { planningFaq } from '../../data/visit-faq';
+interface Text {name:string; title:string; description:string; lead:string; story:string; access:string; caution:string; alt:string; faq:Array<[string,string]>}
+export interface Guide {slug:string; image:string; width?:number; height:number; resized?:boolean; credit:string; imageSource:string; license:string; licenseName:string; source:string; query:string; address:string; texts:Record<Locale,Text>}
+const {guide,locale='ja'}=Astro.props as {guide:Guide;locale?:Locale};
+const c=guide.texts[locale];const faqs:FaqItem[]=c.faq.map(([q,a])=>({q:{ja:q,en:q,'zh-Hant':q},a:{ja:a,en:a,'zh-Hant':a}}));
+faqs.push(...(planningFaq[guide.slug] ?? []));
+const mapQuery = guide.query.includes(guide.address) ? guide.query : [guide.query, guide.address].join(' ');
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
+const schema={'@context':'https://schema.org','@type':'TouristAttraction',name:c.name,description:c.description,url:`https://mikaerinotaki.com${locale==='ja'?'':'/'+locale}/${guide.slug}/`,image:`https://mikaerinotaki.com/images/${guide.image}`,address:{'@type':'PostalAddress',streetAddress:guide.address,addressLocality:'唐津市',addressRegion:'佐賀県',addressCountry:'JP'},hasMap:map,sameAs:guide.source};
+const labels={ja:{story:'見どころ',basic:'基本情報',address:'所在地',access:'場所とアクセス',faq:'よくある質問',map:'地図を開く',reviews:'地図でこの場所の評価・口コミを見る',source:'公式・観光案内',back:'周辺コースへ'},en:{story:'What to see',basic:'Visitor information',address:'Location',access:'Location and access',faq:'Frequently asked questions',map:'Open the map',reviews:'See ratings and reviews for this place on Maps',source:'Official visitor information',back:'Area itineraries'},'zh-Hant':{story:'看點',basic:'基本資訊',address:'所在地',access:'地點與交通',faq:'常見問題',map:'開啟地圖',reviews:'在地圖查看此地評分與評論',source:'官方旅遊資訊',back:'返回周邊行程'}}[locale];
+const photoLabel = { ja: '写真', en: 'Photo', 'zh-Hant': '照片' }[locale];
+const resizedLabel = { ja: '（サイズ調整済み）', en: ' (resized)', 'zh-Hant': '（已調整尺寸）' }[locale];
+---
+<Base title={c.title} description={c.description} locale={locale} crumb={c.name} faqs={faqs} ogImage={`/images/${guide.image}`}>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}/>
+<PageHead crumb="KARATSU" title={c.name} lead={c.lead} locale={locale}><AttractionHeroLinks slug={guide.slug} map={map} locale={locale} /></PageHead>
+<section class="section"><div class="wrap"><AttractionIntro slug={guide.slug} name={c.name} story={c.story} locale={locale} />
+<AttractionBasics slug={guide.slug} name={c.name} address={guide.address} map={map} source={guide.source} locale={locale} />
+<figure><img src={`/images/${guide.image}`} width={guide.width ?? 1280} height={guide.height} alt={c.alt} style="max-width:100%;height:auto"/><figcaption>{photoLabel} · <a href={guide.imageSource}>{guide.credit} / Wikimedia Commons</a>, <a href={guide.license}>{guide.licenseName}</a>{guide.resized === false ? '' : resizedLabel}.</figcaption></figure>
+<h2>{labels.access}</h2><p>{c.access}</p><p>{c.caution}</p><p><a href={map}>{labels.map}</a> · <a href={guide.source}>{labels.source}</a></p><p><a href={map}>{labels.reviews} ↗</a></p>
+{guide.slug === 'kannon-falls' && <p><a href="https://www.asobo-saga.jp/experiences/detail/6447a053-385a-49ca-b684-a60b95470e64">{locale === 'ja' ? '佐賀県観光サイト：遊歩道情報' : locale === 'en' ? 'Saga tourism: trail information' : '佐賀縣觀光網站：步道資訊'}</a> · <a href="https://www.city.karatsu.lg.jp/page/1382.html">{locale === 'ja' ? '唐津市：道路の通行規制' : locale === 'en' ? 'Karatsu City: road restrictions' : '唐津市：道路通行管制'}</a></p>}
+<h2>{labels.faq}</h2><FAQ items={faqs} locale={locale}/><p><a href={localeUrlSafe('/nearby',locale)}>{labels.back} →</a></p></div></section></Base>

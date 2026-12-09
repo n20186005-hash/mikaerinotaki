@@ -26,7 +26,7 @@ export const routes: WalkRoute[] = [
     tab: { ja: '標準', en: 'Standard', 'zh-Hant': '標準' },
     tag: { ja: '初めて・写真', en: 'First visit / photo', 'zh-Hant': '初次・攝影' },
     title: { ja: '標準ルート（クイック観瀑＋撮影）', en: 'Standard route (quick view + photo)', 'zh-Hant': '標準路線（快速觀瀑＋攝影）' },
-    desc: { ja: '駐車場から遊歩道をのぼり、あじさいの群生を眺めながら、橋の上から滝を観賞。最も基本となるルートです。', en: 'From the parking, climb the trail, enjoy the hydrangea beds, and view the falls from the bridge — the most basic route.', 'zh-Hant': '從停車場上步道，邊賞繡球花群邊走，於橋上觀瀑，最基礎的路線。' },
+    desc: { ja: 'ほたる橋駐車場から、現地の案内に従って川沿いの遊歩道へ。あじさいや渓谷を眺め、通行できる範囲で折り返します。', en: 'From Hotaru Bridge parking, follow local signs to the riverside path. Take in the hydrangeas and gorge, then turn back within the open section.', 'zh-Hant': '從螢橋停車場依現場指示走上沿溪步道，沿途賞繡球花與溪谷，在開放範圍內折返。' },
     distance: '約1.5km',
     time: '約60分',
     meta: [
@@ -38,7 +38,7 @@ export const routes: WalkRoute[] = [
     steps: [
       { ja: '駐車場または滝入り口付近に車を停める', en: 'Park near the lot or trail entrance', 'zh-Hant': '停在停車場或瀑布入口附近' },
       { ja: '遊歩道をのぼり、あじさいの群生ポイントを通る', en: 'Climb the trail past the hydrangea beds', 'zh-Hant': '上步道經過繡球花群點' },
-      { ja: '「しぶき橋」「あじさい橋」の上から滝を見下ろす', en: 'Look down at the falls from the Spray/Hydrangea bridges', 'zh-Hant': '從飛沫橋・繡球花橋上俯瞰瀑布' },
+      { ja: '滝が見える場所では、通路を空けて立ち止まる', en: 'If the falls come into view, stop where you can keep the path clear', 'zh-Hant': '看到瀑布時，請在不妨礙通行的位置停留' },
       { ja: '下流側の展望スポットで記念撮影', en: 'Photo at a downstream viewpoint', 'zh-Hant': '在下流式觀景點合影' },
       { ja: '同じ道を戻る', en: 'Return the same way', 'zh-Hant': '原路返回' },
     ],
@@ -49,8 +49,8 @@ export const routes: WalkRoute[] = [
     icon: '🥾',
     tab: { ja: 'じっくり', en: 'Thorough', 'zh-Hant': '仔細' },
     tag: { ja: '自然観察・散策', en: 'Nature watch / walk', 'zh-Hant': '自然觀察・散步' },
-    title: { ja: 'じっくりコース（渓谷と滝つぼ方面）', en: 'Thorough course (gorge & pool side)', 'zh-Hant': '仔細路線（溪谷與瀑潭方向）' },
-    desc: { ja: '標準ルートに加え、滝つぼに近い下流側まで足をのばし、水音と水しぶきを間近で感じるコースです。', en: 'Beyond the standard route, reach downstream near the pool to feel the sound and spray up close.', 'zh-Hant': '在標準路線之外，走到靠近瀑潭的下游，近距離感受水聲與水花。' },
+    title: { ja: 'じっくりコース（渓谷の自然観察）', en: 'Longer walk (gorge and plant life)', 'zh-Hant': '慢遊路線（溪谷與植物觀察）' },
+    desc: { ja: '通行できる遊歩道で、場所ごとの水音や岩肌、植生の変化を観察します。通行止めの手前で引き返してください。', en: 'Listen to the changing sound of the river and look for differences in rock and vegetation along the open trail. Turn back at any closure.', 'zh-Hant': '在開放步道上留意不同位置的水聲、岩壁與植被變化；遇到封閉請折返。' },
     distance: '約2.5km',
     time: '約90分',
     meta: [
@@ -60,13 +60,13 @@ export const routes: WalkRoute[] = [
       { k: { ja: 'ベスト季節', en: 'Best season', 'zh-Hant': '最佳季節' }, v: { ja: '通年（増水時は注意）', en: 'Year-round (care if swollen)', 'zh-Hant': '全年（漲水注意）' } },
     ],
     steps: [
-      { ja: '標準ルートを通って橋まで到達', en: 'Take the standard route to the bridge', 'zh-Hant': '走標準路線到橋' },
-      { ja: '下流側の遊歩道をさらに進む', en: 'Go further along the downstream trail', 'zh-Hant': '續走下游步道' },
-      { ja: '滝つぼに近い場所で水音・水しぶきを観察', en: 'Observe sound & spray near the pool', 'zh-Hant': '在靠近瀑潭處觀察水聲水花' },
+      { ja: 'ほたる橋駐車場で遊歩道の案内を確認', en: 'Check trail signs at Hotaru Bridge parking', 'zh-Hant': '在螢橋停車場查看步道指示' },
+      { ja: '通行できる遊歩道を進む', en: 'Follow the open section of trail', 'zh-Hant': '沿開放路段前行' },
+      { ja: '柵の内側から水音に耳を澄ます', en: 'Listen to the water from behind the railings', 'zh-Hant': '在護欄內側聆聽水聲' },
       { ja: '岩肌と植生をゆっくり観察して戻る', en: 'Slowly watch rock & plants, then return', 'zh-Hant': '慢慢看岩壁與植被後返回' },
       { ja: '同じ道を戻る', en: 'Return the same way', 'zh-Hant': '原路返回' },
     ],
-    note: { ja: '増水時や悪天候のあとは、下流への立ち入りは避けてください。', en: 'After swelling or bad weather, avoid going downstream.', 'zh-Hant': '漲水或惡劣天候後，勿前往下游。' },
+    note: { ja: '大雨や増水時は渓谷に入らないでください。', en: 'Stay out of the gorge during heavy rain or high water.', 'zh-Hant': '大雨或溪水上漲時請勿進入溪谷。' },
   },
   {
     id: 'easy',
@@ -86,7 +86,7 @@ export const routes: WalkRoute[] = [
     steps: [
       { ja: '滝に近い駐車スペース（上流側）に停める', en: 'Use the falls-near (upstream) parking', 'zh-Hant': '用靠近瀑布（上游側）車位' },
       { ja: '傾斜の少ない区間から、遠景で滝を眺める', en: 'View from a gentle-slope section at a distance', 'zh-Hant': '從坡度小地段遠觀瀑布' },
-      { ja: '橋のたもと・東屋で休憩', en: 'Rest at the bridge base / gazebo', 'zh-Hant': '在橋墩・涼亭休息' },
+      { ja: '通行を妨げない場所で休憩', en: 'Rest where you can keep the path clear', 'zh-Hant': '在不妨礙通行的位置休息' },
       { ja: '無理に滝つぼへ下りず、同じ道を戻る', en: 'Don’t force down to the pool; return the same way', 'zh-Hant': '勿勉強下瀑潭，原路返回' },
     ],
     note: { ja: '車椅子での滝つぼ近くの通行は難しい区間があります。入口付近の観瀑が現実的です。', en: 'Wheelchair access near the pool is hard; viewing near the entrance is realistic.', 'zh-Hant': '輪椅前往瀑潭附近有難行段，入口附近賞瀑較實際。' },
@@ -107,7 +107,7 @@ export const routes: WalkRoute[] = [
       { k: { ja: 'ベスト季節', en: 'Best season', 'zh-Hant': '最佳季節' }, v: { ja: '6月（あじさい）', en: 'June (hydrangea)', 'zh-Hant': '6月（繡球花）' } },
     ],
     steps: [
-      { ja: '早朝に到着し、橋の上から展望', en: 'Arrive at dawn, view from the bridge', 'zh-Hant': '清晨抵達，於橋上展望' },
+      { ja: '足元が見える明るさになってから、開放区間で構図を探す', en: 'Once it is light enough to see your footing, look for a composition within the open area', 'zh-Hant': '等天色明亮、看得清腳下，再在開放範圍內取景' },
       { ja: 'あじさいを前景にした構図を確保', en: 'Frame hydrangea in the foreground', 'zh-Hant': '以繡球花為前景構圖' },
       { ja: '中望遠で岩壁と水流を圧縮', en: 'Compress rock & flow with a medium telephoto', 'zh-Hant': '中長焦壓縮岩壁與水流' },
       { ja: '水しぶきの近景を長秒で', en: 'Spray close-up with long exposure', 'zh-Hant': '水花近景用慢門' },
