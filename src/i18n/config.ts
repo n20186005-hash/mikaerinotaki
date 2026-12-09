@@ -61,7 +61,6 @@ export function localeUrl(slug: string, locale: Locale): string {
 
 /** 若目标语系有该页译文则用语系路径，否则回退到 ja 路径（避免 404）。保留 #hash 锚点。 */
 export function localeUrlSafe(slug: string, locale: Locale): string {
-  if (locale === 'ja') return slug;
   const hashIndex = slug.indexOf('#');
   const path = hashIndex >= 0 ? slug.slice(0, hashIndex) : slug;
   const hash = hashIndex >= 0 ? slug.slice(hashIndex) : '';
