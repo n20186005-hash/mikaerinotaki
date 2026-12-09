@@ -1,0 +1,59 @@
+---
+import { attractionKinds, kindBySlug, openingDetails } from '../data/visit-basics';
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  slug: string;
+  name: string;
+  address: string;
+  map: string;
+  source: string;
+  locale: Locale;
+}
+
+const { slug, name, address, map, source, locale } = Astro.props;
+const details = openingDetails[slug];
+const labels = {
+  ja: { basic: '基本情報', name: '名称', kind: '種類', region: '地域', area: '佐賀県唐津市', address: '所在地', hours: '開館・見学時間', fee: '入場料', source: '施設の利用案内', map: 'Google マップで場所を見る' },
+  en: { basic: 'Basic information', name: 'Name', kind: 'Type', region: 'Area', area: 'Karatsu, Saga', address: 'Address', hours: 'Visiting hours', fee: 'Admission', source: 'Official visitor information', map: 'Find this place on Google Maps' },
+  'zh-Hant': { basic: '基本資訊', name: '景點名稱', kind: '景點類型', region: '地區', area: '佐賀縣唐津市', address: '地址', hours: '開放時間', fee: '門票', source: '官方參觀資訊', map: '在 Google 地圖查看此地' },
+}[locale];
+---
+
+<section aria-labelledby="attraction-basics">
+  <h2 id="attraction-basics">{labels.basic}</h2>
+  <div class="table-scroll">
+    <table>
+      <tbody>
+        <tr><th scope="row">{labels.name}</th><td>{name}</td></tr>
+        <tr><th scope="row">{labels.kind}</th><td>{attractionKinds[kindBySlug[slug]][locale]}</td></tr>
+        <tr><th scope="row">{labels.region}</th><td>{labels.area}</td></tr>
+        <tr><th scope="row">{labels.address}</th><td><span lang="ja">{address}</span> · <a href={map}>{labels.map}</a></td></tr>
+        {details?.hours && <tr><th scope="row">{labels.hours}</th><td>{details.hours[locale]}</td></tr>}
+        {details?.fee && <tr><th scope="row">{labels.fee}</th><td>{details.fee[locale]}</td></tr>}
+      </tbody>
+    </table>
+  </div>
+  <p><a href={details?.source ?? source}>{labels.source} ↗</a></p>
+</section>
+
+<style>
+  @media (max-width: 520px) {
+    table {
+      min-width: 0;
+    }
+
+    th,
+    td {
+      padding-inline: 10px;
+    }
+
+    th {
+      width: 30%;
+    }
+
+    td {
+      overflow-wrap: anywhere;
+    }
+  }
+</style>

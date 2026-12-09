@@ -1,0 +1,40 @@
+---
+import type { Locale } from '../i18n/config';
+import { visitNotes } from '../data/visit-notes';
+
+interface Props {
+  slug: string;
+  name: string;
+  story: string;
+  locale: Locale;
+}
+
+const { slug, name, story, locale } = Astro.props;
+const notes = visitNotes[slug];
+const labels = {
+  ja: { about: `${name}について`, source: '案内・資料', walk: '見学の順路', photo: '撮影のヒント' },
+  en: { about: `About ${name}`, source: 'Visitor and heritage information', walk: 'Suggested walk', photo: 'Where to take a photo' },
+  'zh-Hant': { about: `關於${name}`, source: '參觀資訊與資料', walk: '建議步行順序', photo: '拍攝位置' },
+}[locale];
+---
+
+<section aria-labelledby="about-attraction">
+  <h2 id="about-attraction">{labels.about}</h2>
+  {notes && <p>{notes.stewardship[locale]} <a href={notes.source}>{labels.source}</a></p>}
+  <p>{story}</p>
+  {notes && (
+    <>
+      <h3>{labels.walk}</h3>
+      <ol>{notes.walk.map((step) => <li>{step[locale]}</li>)}</ol>
+      <h3>{labels.photo}</h3>
+      <p>{notes.photo[locale]}</p>
+    </>
+  )}
+</section>
+
+<style>
+  ol {
+    list-style: decimal;
+    padding-inline-start: 1.5em;
+  }
+</style>

@@ -16,8 +16,8 @@ export const LOCALE_META: Record<Locale, { label: string; htmlLang: string; ogLo
 
 /** 各非默认语系中，已提供译文的 slug（'' = 首页）。ja 默认拥有全部页面。 */
 export const translatedSlugs: Record<Exclude<Locale, 'ja'>, string[]> = {
-  en: ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk'],
-  'zh-Hant': ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk'],
+  en: ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk', 'udono-sekibutsu', 'warabino'],
+  'zh-Hant': ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk', 'udono-sekibutsu', 'warabino'],
 };
 
 /** 全站路由（slug，'' = 首页），sitemap 使用 */
@@ -33,6 +33,8 @@ export const ROUTES: string[] = [
   'photo',
   'history',
   'walk',
+  'udono-sekibutsu',
+  'warabino',
 ];
 
 export function hasTranslation(locale: Locale, slug: string): boolean {

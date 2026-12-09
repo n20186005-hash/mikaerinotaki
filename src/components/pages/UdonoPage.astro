@@ -1,0 +1,40 @@
+---
+import AttractionBasics from '../AttractionBasics.astro';
+import AttractionHeroLinks from '../AttractionHeroLinks.astro';
+import AttractionIntro from '../AttractionIntro.astro';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../PageHead.astro';
+import FAQ from '../FAQ.astro';
+import { localeUrlSafe, type Locale } from '../../i18n/config';
+import type { FaqItem } from '../../data/faq';
+const { locale = 'ja' } = Astro.props as { locale?: Locale };
+const content = {
+  ja: { title: '鵜殿石仏群｜相知の磨崖仏とアクセス', description: '唐津市相知町の鵜殿石仏群を紹介。中世の石仏、相知駅・肥前久保駅からのアクセス、駐車場と訪問時の注意。', name: '鵜殿石仏群', lead: '岩肌に刻まれた中世の仏たち。見帰りの滝とあわせて相知の歴史にふれる。', history: '岩に残る祈り', body: '鵜殿石仏群は佐賀県指定史跡です。唐津観光協会によると、60余体の石仏が確認され、南北朝から室町・戦国時代の作とされています。空海がこの地を訪れたという伝承と、今見える中世の石仏の年代をあわせて知ると、岩窟が祈りの場として受け継がれてきたことが伝わります。', access: '場所とアクセス', address: '佐賀県唐津市相知町天徳。JR唐津線の相知駅から徒歩約30分、JR筑肥線の肥前久保駅から約20分。駐車場があります。交通や現地の状況は出発前にご確認ください。', contact: '問い合わせ先：唐津市相知市民センター 0955-53-7125（唐津観光協会の案内）。', care: '石仏や周囲の文化財に触れず、立入表示に従ってください。足元に気をつけ、悪天候時は訪問を控えましょう。', faq: 'よくある質問', map: '鵜殿石仏群の地図を開く', source: '唐津観光協会の案内', back: '周辺のモデルコースへ', alt: '鵜殿石仏群の正面、岩壁に刻まれた石仏と覆い屋根' },
+  en: { title: 'Udono Stone Buddhas | History and access in Ouchi', description: 'Explore the medieval Udono stone Buddhas in Karatsu, with station access, parking and visitor advice.', name: 'Udono Stone Buddhas', lead: 'Medieval figures carved into rock offer a quiet encounter with Ouchi’s history near Mikaeri Falls.', history: 'A place of prayer in stone', body: 'Saga Prefecture designates the Udono stone Buddhas as a historic site. The Karatsu Tourism Association reports more than 60 figures, dating from the Nanbokucho through the Muromachi and Sengoku periods. Local tradition links the site to the monk Kūkai. The medieval carvings give a later glimpse of how the rock shelter was used for worship.', access: 'Location and access', address: 'Tentoku, Ouchi-machi, Karatsu, Saga. The tourism association lists about 30 minutes on foot from Ouchi Station (JR Karatsu Line), or about 20 minutes from Hizen-Kubo Station (JR Chikuhi Line). Parking is available. Check transport and local conditions before leaving.', contact: 'Visitor contact: Karatsu City Ouchi Civic Center, 0955-53-7125, as listed by the tourism association.', care: 'Do not touch the carvings or other heritage features; follow access signs. Watch your footing and postpone your visit in bad weather.', faq: 'Frequently asked questions', map: 'Open a map of the Udono stone Buddhas', source: 'Karatsu Tourism Association guide', back: 'Area itineraries', alt: 'Front view of the Udono stone Buddhas carved into a rock face under a protective roof' },
+  'zh-Hant': { title: '鵜殿石佛群｜相知的磨崖佛與交通', description: '介紹唐津市相知町的鵜殿石佛群、中世佛雕、兩座車站的步行時間與停車資訊。', name: '鵜殿石佛群', lead: '岩壁上的中世佛像，與見返瀑布安排在同一天，順道認識相知的歷史。', history: '留在岩壁上的祈願', body: '鵜殿石佛群是佐賀縣指定史跡。唐津觀光協會介紹，這裡已確認六十餘尊石佛，年代涵蓋南北朝至室町、戰國時代。地方傳說把此地與空海相連，現存的中世佛雕則見證岩窟後來的信仰活動。', access: '地點與交通', address: '佐賀縣唐津市相知町天德。從 JR 唐津線相知站步行約 30 分鐘，或從 JR 筑肥線肥前久保站步行約 20 分鐘。現場有停車場。出發前請確認交通及當地狀況。', contact: '洽詢：唐津市相知市民中心 0955-53-7125，資料來自唐津觀光協會。', care: '請勿觸摸石佛與周圍文化財，並遵守現場標示；留意腳下，天候不佳時暫緩前往。', faq: '常見問題', map: '開啟鵜殿石佛群地圖', source: '唐津觀光協會介紹', back: '返回周邊行程', alt: '鵜殿石佛群正面，岩壁上的石佛及保護屋頂' },
+} as const;
+const c = content[locale];
+const faqs: FaqItem[] = [
+ { q:{ja:'鵜殿石仏群はどこにありますか？',en:'Where are the Udono stone Buddhas?', 'zh-Hant':'鵜殿石佛群在哪裡？'},a:{ja:'佐賀県唐津市相知町天徳にあります。',en:'They are in Tentoku, Ouchi-machi, Karatsu, Saga.', 'zh-Hant':'位於佐賀縣唐津市相知町天德。'} },
+ { q:{ja:'電車で行けますか？',en:'Can I reach it by train?', 'zh-Hant':'可以搭火車前往嗎？'},a:{ja:'JR唐津線の相知駅から徒歩約30分、JR筑肥線の肥前久保駅から徒歩約20分です。',en:'Walk about 30 minutes from Ouchi Station on the JR Karatsu Line or 20 minutes from Hizen-Kubo Station on the JR Chikuhi Line.', 'zh-Hant':'從 JR 唐津線相知站步行約 30 分鐘，或從 JR 筑肥線肥前久保站步行約 20 分鐘。'} },
+ { q:{ja:'駐車場はありますか？',en:'Is there parking?', 'zh-Hant':'有停車場嗎？'},a:{ja:'唐津観光協会は駐車場ありと案内しています。',en:'The Karatsu Tourism Association lists parking at the site.', 'zh-Hant':'唐津觀光協會的資料顯示有停車場。'} },
+ { q:{ja:'入場料はかかりますか？',en:'Is there an admission charge?', 'zh-Hant':'需要門票嗎？'},a:{ja:'唐津観光協会は無料と案内しています。',en:'The tourism association lists admission as free.', 'zh-Hant':'唐津觀光協會列為免費。'} },
+ { q:{ja:'石仏はいつごろのものですか？',en:'How old are the carvings?', 'zh-Hant':'石佛的年代為何？'},a:{ja:'確認された石仏は南北朝時代から室町・戦国時代のものとされています。',en:'The documented figures are attributed to the Nanbokucho, Muromachi and Sengoku periods.', 'zh-Hant':'已確認的石佛被認為是南北朝至室町、戰國時代的作品。'} },
+ { q:{ja:'見学の際に気をつけることは？',en:'How should I visit respectfully?', 'zh-Hant':'參觀時要注意什麼？'},a:{ja:'石仏に触れず、立入表示を守り、足元に気をつけて見学してください。',en:'Avoid touching the carvings, obey access signs and watch your footing.', 'zh-Hant':'請勿觸摸石佛，遵守出入標示並留意腳下。'} },
+];
+const map = 'https://www.google.com/maps/search/?api=1&query=%E9%B5%9C%E6%AE%BF%E7%9F%B3%E4%BB%8F%E7%BE%A4%20%E5%94%90%E6%B4%A5%E5%B8%82';
+const attraction = {'@context':'https://schema.org','@type':'TouristAttraction',name:c.name,description:c.description,url:`https://mikaerinotaki.com${locale === 'ja' ? '' : '/' + locale}/udono-sekibutsu/`,image:'https://mikaerinotaki.com/images/udono-sekibutsu.jpg',address:{'@type':'PostalAddress',addressLocality:'Karatsu',addressRegion:'Saga',addressCountry:'JP',streetAddress:'Tentoku, Ouchi-machi'},hasMap:map,sameAs:'https://www.karatsu-kankou.jp/spots/detail/207/'};
+---
+<Base title={c.title} description={c.description} locale={locale} crumb={c.name} faqs={faqs} ogImage="/images/udono-sekibutsu.jpg">
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(attraction)} />
+  <PageHead crumb="UDONO" title={c.name} lead={c.lead} locale={locale}><AttractionHeroLinks slug="udono-sekibutsu" map={map} locale={locale} /></PageHead>
+  <section class="section"><div class="wrap">
+    <AttractionIntro slug="udono-sekibutsu" name={c.name} story={c.body} locale={locale} />
+<AttractionBasics slug="udono-sekibutsu" name={c.name} address="相知町天徳" map={map} source="https://www.karatsu-kankou.jp/spots/detail/207/" locale={locale} />
+<figure><img src="/images/udono-sekibutsu.jpg" width="1280" height="853" alt={c.alt} style="max-width:100%;height:auto" /><figcaption>{{ ja: "写真", en: "Photo", "zh-Hant": "照片" }[locale]} · <a href="https://commons.wikimedia.org/wiki/File:Udono_Sekibutsu_front.jpg">Pekachu / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> {{ ja: "（サイズ調整済み）", en: "(resized)", "zh-Hant": "（已調整尺寸）" }[locale]}</figcaption></figure>
+    <h2>{c.access}</h2><p>{c.address}</p><p>{c.contact}</p><p>{c.care}</p>
+    <p><a href={map}>{c.map}</a> · <a href="https://www.karatsu-kankou.jp/spots/detail/207/">{c.source}</a></p>
+    <h2>{c.faq}</h2><FAQ items={faqs} locale={locale} />
+    <p><a href={localeUrlSafe('/nearby', locale)}>{c.back} →</a></p>
+  </div></section>
+</Base>
