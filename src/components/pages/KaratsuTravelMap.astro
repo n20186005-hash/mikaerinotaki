@@ -1,0 +1,186 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../PageHead.astro';
+import FAQ from '../FAQ.astro';
+import { localeUrlSafe, type Locale } from '../../i18n/config';
+import { mapLabels, mapRoutes, mapFaqs } from '../../data/karatsu-travel-map';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const language = { ja: 0, en: 1, 'zh-Hant': 2 }[locale];
+const t = (value: readonly string[]) => value[language];
+const localized = (value: readonly string[]) => ({
+  ja: value[0],
+  en: value[1],
+  'zh-Hant': value[2],
+});
+const faqs = mapFaqs.map(([q, a]) => ({ q: localized(q), a: localized(a) }));
+const url = (slug: string) => slug ? localeUrlSafe(slug, locale) + '/' : localeUrlSafe(slug, locale);
+
+const segments = [
+  { points: '162,160 169,150 185,143', x: 115, y: 154 },
+  { points: '280,166 281,193 312,207', x: 352, y: 212 },
+  { points: '88,75 66,63 68,44', x: 112, y: 50 },
+  { points: '139,185 158,175 204,144', x: 207, y: 184 },
+  { points: '248,273 292,269 262,316', x: 316, y: 297 },
+];
+const areas = [
+  { code: 'A', x: 56, y: 113 },
+  { code: 'B', x: 125, y: 222 },
+  { code: 'C', x: 309, y: 156 },
+  { code: 'D', x: 225, y: 305 },
+  { code: 'E', x: 238, y: 82 },
+];
+const markerPosition = (x: number, y: number) => ({
+  left: (x / 440 * 100) + '%',
+  top: (y / 360 * 100) + '%',
+});
+---
+
+<Base title={t(mapLabels.title)} description={t(mapLabels.description)} locale={locale} crumb={t(mapLabels.crumb)} faqs={faqs}>
+  <PageHead crumb={t(mapLabels.crumb)} title={t(mapLabels.title)} lead={t(mapLabels.intro)} locale={locale} />
+
+  <section class="section" aria-labelledby="diagram-heading">
+    <div class="wrap">
+      <h2 class="section-title" id="diagram-heading">{t(mapLabels.diagram)}</h2>
+      <div class="map-overview">
+        <figure class="regional-map">
+          <div class="map-graphic">
+            <svg viewBox="0 0 440 360" role="img" aria-labelledby="regional-map-title regional-map-description">
+              <title id="regional-map-title">{t(mapLabels.diagram)}</title>
+              <desc id="regional-map-description">{t(mapLabels.caption)} {mapLabels.areas.map(t).join(' · ')}</desc>
+              <rect width="440" height="360" rx="15" fill="#dcecf1" />
+              <path d="M0 69 Q29 71 48 62 Q60 69 60 82 Q72 95 104 94 Q126 92 121 120 Q121 143 154 142 Q190 132 217 149 Q254 162 282 147 Q322 128 352 144 Q387 150 440 126 V360 H0Z" fill="#f5efdc" stroke="#84a49a" stroke-width="2" />
+              <path d="M48 49 Q53 25 70 23 Q93 28 88 43 Q88 57 74 58 Q57 60 48 49Z" fill="#f5efdc" stroke="#84a49a" stroke-width="2" />
+              <path d="M398 64 V35 M392 43 398 35 404 43" fill="none" stroke="#23493e" stroke-width="2" />
+              {segments.map(({ points }, index) => (
+                <g>
+                  <polyline points={points} fill="none" stroke={mapRoutes[index].color} stroke-width="3.5" stroke-linecap="round" stroke-dasharray="4 5" />
+                  {points.split(' ').map((point) => {
+                    const [x, y] = point.split(',');
+                    return <circle cx={x} cy={y} r="4.5" fill={mapRoutes[index].color} stroke="white" stroke-width="1.5" />;
+                  })}
+                </g>
+              ))}
+            </svg>
+            <div class="map-markers" aria-hidden="true">
+              <span class="map-marker map-north" style={markerPosition(398, 23)}>{t(mapLabels.north)}</span>
+              {areas.map(({ code, x, y }) => (
+                <span class="map-marker map-area" style={markerPosition(x, y)}>{code}</span>
+              ))}
+              {segments.map(({ x, y }, index) => (
+                <span class="map-marker map-route" style={{ ...markerPosition(x, y), background: mapRoutes[index].color }}>{index + 1}</span>
+              ))}
+            </div>
+          </div>
+          <figcaption>
+            <p>{t(mapLabels.caption)}</p>
+            <ul class="map-area-key" role="list">
+              {areas.map(({ code }, index) => (
+                <li><span class="map-area key-code">{code}</span><span>{t(mapLabels.areas[index])}</span></li>
+              ))}
+            </ul>
+          </figcaption>
+        </figure>
+        <nav class="map-legend" aria-label={t(mapLabels.choices)}>
+          {mapRoutes.map((route, index) => (
+            <a href={'#' + route.id}>
+              <span class="route-number" style={{ background: route.color }} aria-hidden="true">{index + 1}</span>
+              {t(route.title)}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="routes-heading">
+    <div class="wrap">
+      <h2 class="section-title" id="routes-heading">{t(mapLabels.choices)}</h2>
+      <div class="map-routes">
+        {mapRoutes.map((route, index) => (
+          <article class="card route-card" id={route.id}>
+            <h3><span class="route-number" style={{ background: route.color }}>{index + 1}</span> {t(route.title)}</h3>
+            <p>{t(route.plan)}</p>
+            <ol>
+              {route.stops.map(([slug, source, name, time, details]) => (
+                <li>
+                  <h4><a href={url(slug)}>{t(name)}</a></h4>
+                  <p class="stop-time">{t(mapLabels.time)} · {t(time)}</p>
+                  <p>{t(details)}</p>
+                  <a class="official-source" href={source}>
+                    {t(mapLabels.official)}<span class="source-context"> · {t(name)}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+            <p class="route-advice">{t(route.advice)}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="preparation-heading">
+    <div class="wrap">
+      <h2 class="section-title" id="preparation-heading">{t(mapLabels.visit)}</h2>
+      <p class="section-lead">{t(mapLabels.tips)}</p>
+      <ul class="visit-links">
+        <li><a href={url('access')}>{t(mapLabels.access)}</a></li>
+        <li><a href={url('walk')}>{t(mapLabels.localWalk)}</a></li>
+        <li><a href="https://www.jrkyushu.co.jp/railway/">{t(['JR九州の時刻・運行情報', 'JR Kyushu timetables and service information', 'JR 九州班次與運行資訊'])}</a></li>
+        <li><a href="https://www.showa-bus.jp/">{t(['昭和バスの路線・時刻表', 'Showa Bus routes and timetables', '昭和巴士路線與時刻表'])}</a></li>
+        <li><a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=410000">{t(mapLabels.weather)}</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="faq-heading">
+    <div class="wrap">
+      <h2 class="section-title" id="faq-heading">{t(mapLabels.faq)}</h2>
+      <FAQ items={faqs} locale={locale} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .map-overview { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 1.5rem; margin-top: 1.5rem; }
+  .regional-map { margin: 0; }
+  .map-graphic { position: relative; }
+  .regional-map svg { display: block; width: 100%; height: auto; }
+  .regional-map figcaption { margin-top: .65rem; font-size: .95rem; }
+  .regional-map figcaption p { margin: 0; }
+  .map-markers { position: absolute; inset: 0; pointer-events: none; }
+  .map-marker, .key-code { display: grid; place-items: center; width: 24px; height: 24px; font-size: 14px; font-weight: 700; line-height: 1; }
+  .map-marker { position: absolute; transform: translate(-50%, -50%); }
+  .map-area { border: 1px solid #23493e; border-radius: 4px; background: #fffdf5; color: #21463c; }
+  .map-route { border: 1px solid white; border-radius: 50%; color: white; }
+  .map-north { color: #21463c; }
+  .map-area-key { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1rem; padding: 0; margin: .7rem 0 0; list-style: none; font-size: 1rem; }
+  .map-area-key li { display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: start; gap: .45rem; overflow-wrap: anywhere; }
+  .map-legend .route-number { font-size: 14px; }
+  .map-legend { display: grid; gap: .4rem; }
+  .map-legend a { display: flex; align-items: center; gap: .65rem; min-height: 48px; padding: .4rem .7rem; color: #21463c; text-decoration: underline; text-underline-offset: .15em; }
+  .route-number { display: inline-grid; place-items: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; color: white; font-size: .88rem; flex: 0 0 auto; vertical-align: middle; }
+  .map-routes { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+  .route-card { min-width: 0; scroll-margin-top: 6rem; }
+  .route-card h3 { margin-bottom: .65rem; }
+  .route-card p { margin: .35rem 0; }
+  .route-card ol { list-style: decimal; padding-inline-start: 1.4rem; margin-block: 1rem; }
+  .route-card li { margin-block: 1rem; padding-inline-start: .25rem; }
+  .route-card li::marker { color: #2f6744; font-weight: 700; }
+  .stop-time { font-size: .9rem; font-weight: 600; }
+  .route-card a, .visit-links a { color: #21463c; text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+  .official-source { display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 48px; font-size: .9rem; }
+  .source-context { margin-left: .25rem; }
+  .route-advice { border-left: .2rem solid #749184; padding-inline-start: .8rem; }
+  .visit-links { margin-top: 1rem; }
+  .visit-links a { display: inline-flex; align-items: center; min-height: 48px; }
+  a:focus-visible { outline: .18rem solid #93501c; outline-offset: .2rem; }
+  @media (max-width: 700px) {
+    .map-overview { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  }
+</style>

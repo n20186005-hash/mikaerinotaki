@@ -140,6 +140,12 @@ const homeFaqs = faqs.slice(0, 5);
     </div>
   </section>
 
+  <div class="wrap" style="margin-bottom:28px">
+    <a class="btn btn--outline" href={localeUrlSafe('/karatsu-travel-map', locale) + '/'}>
+      {t({ ja: '唐津観光マップ・5つのテーマで巡る', en: 'Karatsu travel map · five themed routes', 'zh-Hant': '唐津旅遊地圖・五條主題路線' })}
+    </a>
+  </div>
+
   <!-- PLANS BY VISITOR TYPE + HALF/FULL DAY -->
   <VisitPlans locale={locale} />
 
