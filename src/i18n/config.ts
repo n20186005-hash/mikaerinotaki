@@ -16,8 +16,8 @@ export const LOCALE_META: Record<Locale, { label: string; htmlLang: string; ogLo
 
 /** 各非默认语系中，已提供译文的 slug（'' = 首页）。ja 默认拥有全部页面。 */
 export const translatedSlugs: Record<Exclude<Locale, 'ja'>, string[]> = {
-  en: ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk', 'udono-sekibutsu', 'warabino', 'oshima-residence', 'old-karatsu-bank', 'takatori-residence', 'kannon-falls', 'karatsu-castle', 'karatsu-library', 'karatsu-shrine', 'hoto-shrine', 'hizen-nagoya-castle', 'nagoya-museum', 'kyuragi-roadside', 'sayohime-onsen', 'nabatake', 'nakao-residence', 'cape-hado', 'nanatsugama', 'nijinomatsubara', 'yobuko-bridge', 'yobuko-market', 'hikiyama-hall', 'kagami-shrine', 'kashibaru-wetland', 'kaze-park', 'mount-kagami', 'murozono-shrine', 'oura-terraces', 'tateishi-kannon', 'yobuko-atago'],
-  'zh-Hant': ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk', 'udono-sekibutsu', 'warabino', 'oshima-residence', 'old-karatsu-bank', 'takatori-residence', 'kannon-falls', 'karatsu-castle', 'karatsu-library', 'karatsu-shrine', 'hoto-shrine', 'hizen-nagoya-castle', 'nagoya-museum', 'kyuragi-roadside', 'sayohime-onsen', 'nabatake', 'nakao-residence', 'cape-hado', 'nanatsugama', 'nijinomatsubara', 'yobuko-bridge', 'yobuko-market', 'hikiyama-hall', 'kagami-shrine', 'kashibaru-wetland', 'kaze-park', 'mount-kagami', 'murozono-shrine', 'oura-terraces', 'tateishi-kannon', 'yobuko-atago'],
+  en: ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk', 'udono-sekibutsu', 'warabino', 'oshima-residence', 'old-karatsu-bank', 'takatori-residence', 'kannon-falls', 'karatsu-castle', 'karatsu-library', 'karatsu-shrine', 'hoto-shrine', 'hizen-nagoya-castle', 'nagoya-museum', 'kyuragi-roadside', 'sayohime-onsen', 'nabatake', 'nakao-residence', 'cape-hado', 'nanatsugama', 'nijinomatsubara', 'yobuko-bridge', 'yobuko-market', 'hikiyama-hall', 'kagami-shrine', 'kashibaru-wetland', 'kaze-park', 'mount-kagami', 'murozono-shrine', 'oura-terraces', 'tateishi-kannon', 'yobuko-atago', 'karatsu-travel-map'],
+  'zh-Hant': ['', 'access', 'ajisai', 'food', 'faq', 'seasons', 'facilities', 'nearby', 'photo', 'history', 'walk', 'udono-sekibutsu', 'warabino', 'oshima-residence', 'old-karatsu-bank', 'takatori-residence', 'kannon-falls', 'karatsu-castle', 'karatsu-library', 'karatsu-shrine', 'hoto-shrine', 'hizen-nagoya-castle', 'nagoya-museum', 'kyuragi-roadside', 'sayohime-onsen', 'nabatake', 'nakao-residence', 'cape-hado', 'nanatsugama', 'nijinomatsubara', 'yobuko-bridge', 'yobuko-market', 'hikiyama-hall', 'kagami-shrine', 'kashibaru-wetland', 'kaze-park', 'mount-kagami', 'murozono-shrine', 'oura-terraces', 'tateishi-kannon', 'yobuko-atago', 'karatsu-travel-map'],
 };
 
 /** 全站路由（slug，'' = 首页），sitemap 使用 */
@@ -63,6 +63,7 @@ export const ROUTES: string[] = [
   'oura-terraces',
   'tateishi-kannon',
   'yobuko-atago',
+  'karatsu-travel-map',
 ];
 
 export function hasTranslation(locale: Locale, slug: string): boolean {
