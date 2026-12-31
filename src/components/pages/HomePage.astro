@@ -312,7 +312,7 @@ const homeFaqs = faqs.slice(0, 5);
         {t({ ja: '訪客サービスと周辺施設', en: 'Facilities & services', 'zh-Hant': '訪客設施與周邊' })}<span class="h2-en">{t({ ja: `Facilities & services near ${entity.fullNameEn}`, en: `Facilities & services near ${entity.fullNameEn}`, 'zh-Hant': `Facilities & services near ${entity.fullNameEn}` })}</span>
       </h2>
       <p class="section-lead" style="margin-bottom:26px">
-        {t({ ja: 'トイレ・駐車場・飲食・宿泊・買い物・給油やEV充電まで。種類ごとに中立的にまとめています（当サイトは特定の店舗を紹介しません）。', en: 'Toilets, parking, food, stays, shopping, fuel and EV charging — summarised neutrally by type (we recommend no specific shop).', 'zh-Hant': '廁所、停車、餐飲、住宿、購物、加油與EV充電，按類型中立整理（本站不推薦特定店家）。' })}
+        {t({ ja: 'トイレ・駐車場・飲食・宿泊・買い物・給油やEV充電まで。種類ごとに中立的にまとめています（施設案内では特定の店舗を紹介しません）。', en: 'Toilets, parking, food, stays, shopping, fuel and EV charging — summarised neutrally by type (the facilities guide recommends no specific shop).', 'zh-Hant': '廁所、停車、餐飲、住宿、購物、加油與EV充電，按類型中立整理（設施指南不推薦特定店家）。' })}
       </p>
       <div class="grid grid-3">
         {facilityGroups.slice(0, 3).map((g) => <FacilityCard group={g} locale={locale} />)}

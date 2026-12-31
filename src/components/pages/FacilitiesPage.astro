@@ -45,7 +45,7 @@ const m = meta[locale];
   <section class="section">
     <div class="wrap">
       <div class="notice" style="margin-bottom:30px">
-        <strong>{t({ ja: 'このページの方針：', en: 'Our approach: ', 'zh-Hant': '本頁方針：' })}</strong>{t({ ja: '当サイトは独立した解説サイトです。特定の店舗名・施設名は紹介せず、<strong>施設の種類と、おおよその範囲・距離感</strong>のみをまとめています。営業状況や台数は変わるため、最新情報は現地の案内・公式情報でご確認ください。', en: 'This is a independent guide. We name no specific shop or facility, summarising only the <strong>type of facility and its rough range / distance</strong>. Hours and capacity change — check local signage or official info for the latest.', 'zh-Hant': '本站為獨立旅遊指南。不介紹特定店家或設施名，僅整理<strong>設施類型與大致範圍・距離感</strong>。營業與車位會變動，最新資訊請查現場指引或官方資訊。' })}
+        <strong>{t({ ja: 'このページの方針：', en: 'Our approach: ', 'zh-Hant': '本頁方針：' })}</strong>{t({ ja: '当サイトは独立した解説サイトです。このページでは特定の店舗名・施設名は紹介せず、<strong>施設の種類と、おおよその範囲・距離感</strong>のみをまとめています。営業状況や台数は変わるため、最新情報は現地の案内・公式情報でご確認ください。', en: 'This is an independent guide. This page lists no specific shop or facility and covers only the <strong>type of facility and its rough range / distance</strong>. Hours and capacity change — check local signage or official info for the latest.', 'zh-Hant': '本站為獨立旅遊指南。本頁不介紹特定店家或設施名，僅整理<strong>設施類型與大致範圍・距離感</strong>。營業與車位會變動，最新資訊請查現場指引或官方資訊。' })}
       </div>
       <div class="grid grid-2">
         {facilityGroups.map((g) => <FacilityCard group={g} locale={locale} />)}

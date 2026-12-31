@@ -128,6 +128,22 @@ const markerPosition = (x: number, y: number) => ({
     <div class="wrap">
       <h2 class="section-title" id="preparation-heading">{t(mapLabels.visit)}</h2>
       <p class="section-lead">{t(mapLabels.tips)}</p>
+      <aside class="stay" aria-labelledby="stay-heading">
+        <h3 id="stay-heading">{t(['唐津で1泊するなら', 'Where to stay between routes', '唐津兩日遊住哪裡？'])}</h3>
+        <p>{t([
+          '初日に唐津城を巡り、虹の松原の近くで1泊すると、翌日は相知に向かえます。見帰りの滝の見学は無料で、宿泊は任意です。ホテルの送迎は滝まで行きません。列車ならJR相知駅からの往復タクシーを別途手配しましょう。',
+          'After visiting Karatsu Castle, you can spend the night near the Niji-no-Matsubara pine grove and head to Ōchi the next day. Visiting the falls is free and requires no hotel stay. The hotel shuttle does not serve the falls. If arriving by train, arrange a round-trip taxi from JR Ōchi Station.',
+          '第一天逛唐津城後，可在虹之松原附近住一晚，隔天再往相知。瀑布可免費自行參觀，無須訂房。飯店接駁車不到瀑布，搭火車請另約從 JR 相知站往返的計程車。'
+        ])}</p>
+        <p class="stay-disclosure">{t([
+          '広告｜このリンクからTrip.comで宿泊を予約すると、当サイトが紹介料を受け取る場合があります。',
+          'We may earn a commission if you book a stay on Trip.com through this link.',
+          '廣告｜透過此連結在 Trip.com 訂房，本站可能獲得佣金。'
+        ])}</p>
+        <a class="stay-link" rel="sponsored" href="https://www.trip.com/hotels/karatsu-hotel-detail-1678513/karatsu-seaside-hotel/?Allianceid=7974128&SID=339481073&trip_sub1=&trip_sub3=D22960996">
+          {t(['唐津シーサイドホテルの空室を確認', 'Check rooms at Karatsu Seaside Hotel', '查看唐津海濱飯店空房'])}
+        </a>
+      </aside>
       <ul class="visit-links">
         <li><a href={url('access')}>{t(mapLabels.access)}</a></li>
         <li><a href={url('walk')}>{t(mapLabels.localWalk)}</a></li>
@@ -147,6 +163,13 @@ const markerPosition = (x: number, y: number) => ({
 </Base>
 
 <style>
+  .stay { max-width: 640px; margin-block: 1.5rem; padding-block: 1.25rem; border-block: 1px solid var(--sand); }
+  .stay h3 { font-size: 1.2rem; margin-bottom: .5rem; }
+  .stay-disclosure { font-size: .93rem; margin-block: .75rem; }
+  .stay-link { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 320px; max-width: 100%; min-height: 64px; padding: 8px 12px; border-radius: 12px; background: var(--forest); color: white; font-size: 17px; font-weight: 700; line-height: 1.35; text-align: center; text-wrap: balance; overflow-wrap: anywhere; }
+  .stay-link:hover { background: var(--forest-2); text-decoration: underline; }
+  .stay-link:focus-visible { outline: 3px solid var(--forest); outline-offset: 4px; }
+  @media (max-width: 700px) { .stay-link { width: 100%; } }
   .map-overview { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 1.5rem; margin-top: 1.5rem; }
   .regional-map { margin: 0; }
   .map-graphic { position: relative; }
