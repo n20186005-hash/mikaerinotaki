@@ -143,6 +143,14 @@ const markerPosition = (x: number, y: number) => ({
         <a class="stay-link" rel="sponsored" href="https://www.trip.com/hotels/karatsu-hotel-detail-1678513/karatsu-seaside-hotel/?Allianceid=7974128&SID=339481073&trip_sub1=&trip_sub3=D22960996">
           {t(['唐津シーサイドホテルの空室を確認', 'Check rooms at Karatsu Seaside Hotel', '查看唐津海濱飯店空房'])}
         </a>
+        <p class="stay-disclosure">
+          {t([
+            '上の宿泊リンクには紹介元を示すIDが含まれます。当サイトはこのリンクのために追跡用SDKを追加したり、Cookieを新たに設定したりしません。移動先のTrip.comでは、IPアドレス、ブラウザー情報、紹介元IDを処理し、同社の方針に従ってCookieを設定する場合があります。',
+            'The hotel link includes a referral ID. We add no tracking SDK or cookies for this link. Once you leave this site, Trip.com may process your IP address, browser information and referral ID and may set cookies under its own policy.',
+            '上方訂房連結含有推薦識別碼。本站不會為此連結新增追蹤用 SDK 或設定新的 Cookie。離開本站後，Trip.com 可能會處理您的 IP 位址、瀏覽器資訊與推薦識別碼，並依其政策設定 Cookie。'
+          ])}{' '}
+          <a href="https://www.trip.com/contents/service-guideline/privacy-policy.html"><u>{t(['Trip.comのプライバシーポリシー', 'Trip.com privacy policy', 'Trip.com 隱私政策'])}</u></a>
+        </p>
       </aside>
       <ul class="visit-links">
         <li><a href={url('access')}>{t(mapLabels.access)}</a></li>
